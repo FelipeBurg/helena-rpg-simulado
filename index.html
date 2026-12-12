@@ -533,9 +533,17 @@
     <!-- ==================== RESUMO DA RODADA DE MINI-GAME ==================== -->
     <section id="screen-mg-summary" class="screen" aria-labelledby="mg-summary-title">
       <div class="report-card glass-panel">
-        <div class="report-badge report-badge--victory">TREINO CONCLUÍDO</div>
+        <div id="mg-summary-badge" class="report-badge report-badge--victory">TREINO CONCLUÍDO</div>
         <h2 id="mg-summary-title" class="report-title">Rodada Finalizada!</h2>
         <p id="mg-summary-subtitle" class="report-subtitle"></p>
+
+        <div id="mg-completion-reward" class="mg-completion-reward hidden" role="status">
+          <span class="mg-completion-reward__medal" aria-hidden="true">🏅</span>
+          <div>
+            <strong class="mg-completion-reward__title">Medalha Gatinha Esperta</strong>
+            <p class="mg-completion-reward__text">Parabéns, minha princesa, conseguiu dominar todos os conceitos! Não tenho dúvidas de que tu irá bem na prova, afinal, tu é uma gata esperta e esforçada, sou teu fã, mil beijos pra tu!</p>
+          </div>
+        </div>
 
         <div class="report-kpis">
           <div class="kpi-card">

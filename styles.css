@@ -1715,6 +1715,31 @@ body {
   color: var(--text-secondary);
 }
 
+.mg-completion-reward {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 18px;
+  border: 1px solid rgba(250, 204, 21, 0.55);
+  border-radius: var(--radius-md);
+  background: linear-gradient(120deg, rgba(250, 204, 21, 0.16), rgba(16, 185, 129, 0.12));
+}
+
+.mg-completion-reward__medal {
+  font-size: 2.8rem;
+  line-height: 1;
+}
+
+.mg-completion-reward__title {
+  color: #fde68a;
+  font-size: 1.08rem;
+}
+
+.mg-completion-reward__text {
+  margin: 4px 0 0;
+  color: var(--text-secondary);
+}
+
 .report-kpis {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
@@ -2095,6 +2120,7 @@ body {
   margin: 0;
   color: var(--text-secondary);
   font-size: 0.96rem;
+  white-space: pre-line;
 }
 
 .mg-feedback__footer {

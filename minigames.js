@@ -129,7 +129,10 @@
     btnMgNext: document.getElementById('btn-mg-next'),
 
     // Resumo
+    mgSummaryBadge: document.getElementById('mg-summary-badge'),
+    mgSummaryTitle: document.getElementById('mg-summary-title'),
     mgSummarySubtitle: document.getElementById('mg-summary-subtitle'),
+    mgCompletionReward: document.getElementById('mg-completion-reward'),
     mgSumCorrect: document.getElementById('mg-sum-correct'),
     mgSumCombo: document.getElementById('mg-sum-combo'),
     mgSumMastery: document.getElementById('mg-sum-mastery'),
@@ -416,7 +419,7 @@
   function renderLacuna(item) {
     const highlighted = escapeHtml(item.enunciado).replace(
       /_{3,}/g,
-      '<span id="mg-blank-slot" class="blank-slot">______</span>'
+      '<span class="mg-blank-slot blank-slot">______</span>'
     );
     dom.mgPromptArea.innerHTML = `<p class="mg-prompt-text">${highlighted}</p>`;
 
@@ -442,12 +445,15 @@
   function handleLacunaChoice(item, chosenText, clickedBtn, gridEl) {
     if (mgState.itemResolved) return;
     const isCorrect = chosenText === item.correta;
-    const blankEl = document.getElementById('mg-blank-slot');
+    const blankEls = dom.mgPromptArea.querySelectorAll('.mg-blank-slot');
+    const correctParts = blankEls.length > 1
+      ? item.correta.split(/\s*\/\s*/)
+      : [item.correta];
 
-    if (blankEl) {
-      blankEl.textContent = item.correta;
+    blankEls.forEach((blankEl, index) => {
+      blankEl.textContent = correctParts[index] || item.correta;
       blankEl.classList.add(isCorrect ? 'blank-slot--filled-ok' : 'blank-slot--filled-err');
-    }
+    });
 
     gridEl.querySelectorAll('.mg-opt-btn').forEach((b) => {
       b.disabled = true;
@@ -683,7 +689,10 @@
     dom.mgFeedbackBadge.textContent = isSuccess ? '✅ CONCEITO DOMINADO!' : '⚠️ REFORÇO NECESSÁRIO';
 
     dom.mgFeedbackDeckNote.classList.toggle('hidden', isSuccess);
-    dom.mgFeedbackText.textContent = `${prefixMessage}${item.explicacao || ''}`;
+    const explanation = `${prefixMessage}${item.explicacao || ''}`;
+    dom.mgFeedbackText.textContent = item.fonte
+      ? `${explanation}${explanation ? '\n\n' : ''}Fonte: ${item.fonte}`
+      : explanation;
 
     const isLast = mgState.currentIndex >= mgState.queue.length - 1;
     dom.btnMgNext.textContent = isLast ? 'Concluir Rodada →' : 'Próxima →';
@@ -704,8 +713,12 @@
 
     const total = mgState.queue.length;
     const totalGlobal = mgState.data?.itens.length || 0;
-    const masteredCount = mgState.masteredIds.size;
+    const masteredCount = mgState.data.itens.filter((item) => mgState.masteredIds.has(item.id)).length;
+    const hasMasteredAll = totalGlobal > 0 && masteredCount === totalGlobal;
 
+    dom.mgSummaryBadge.textContent = hasMasteredAll ? 'RECOMPENSA DESBLOQUEADA' : 'TREINO CONCLUÍDO';
+    dom.mgSummaryTitle.textContent = hasMasteredAll ? '🏅 Gatinha Esperta!' : 'Rodada Finalizada!';
+    dom.mgCompletionReward.classList.toggle('hidden', !hasMasteredAll);
     dom.mgSummarySubtitle.textContent = `Modo: ${getModeLabel(mgState.currentMode)}`;
     dom.mgSumCorrect.textContent = `${mgState.roundCorrect}/${total}`;
     dom.mgSumCombo.textContent = `${mgState.maxRoundCombo}x`;
