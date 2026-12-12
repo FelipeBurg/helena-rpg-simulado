@@ -1,0 +1,570 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Arena de Memorização &amp; Helena RPG — Simulado Gamificado</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&family=Space+Grotesk:wght@600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow--cyan" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow--crimson" aria-hidden="true"></div>
+
+  <!-- ==================== HEADER FIXO GLOBAL ==================== -->
+  <header id="global-header" class="global-header">
+    <div class="global-header__inner">
+      <div class="brand-group">
+        <button id="btn-go-hub" class="brand-btn" type="button" title="Voltar ao Menu Principal">
+          <span class="brand-logo">⚔️</span>
+          <span class="brand-text">
+            <strong>Arena de Memorização</strong>
+            <small>Gestão de Processos &amp; Helena RPG</small>
+          </span>
+        </button>
+      </div>
+
+      <div class="header-stats">
+        <div class="header-combo" title="Combo atual de acertos">
+          <span>🔥</span>
+          <span id="global-combo-value" class="mono">0x</span>
+        </div>
+
+        <div class="mastery-widget" title="Conceitos dominados nos Mini-Games">
+          <div class="mastery-widget__top">
+            <span>Maestria Global</span>
+            <span id="global-mastery-text" class="mono">0 / 0</span>
+          </div>
+          <div class="mastery-track">
+            <div id="global-mastery-fill" class="mastery-fill" style="width: 0%"></div>
+          </div>
+        </div>
+
+        <button id="btn-reset-progress" class="btn-reset" type="button" title="Resetar progresso salvo no navegador">
+          ↺ Resetar Progresso
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="app-shell">
+    <!-- ==================== HUB INICIAL (MENU PRINCIPAL) ==================== -->
+    <section id="screen-hub" class="screen screen--active" aria-labelledby="hub-title">
+      <!-- Card Destaque: Jogo Principal RPG -->
+      <article class="hub-hero glass-panel">
+        <div class="hub-hero__content">
+          <span class="start-badge">JOGO PRINCIPAL • RPG POR TURNOS</span>
+          <h1 id="hub-title" class="hub-hero__title">
+            <span class="text-gradient-cyan">Helena</span> vs. <span class="text-gradient-crimson">Claudião</span>
+          </h1>
+          <p id="hub-rpg-status" class="hub-hero__desc">
+            Enfrente os guardiões de cada módulo com combo, Chamado do Dragão e Revisão Inteligente.
+          </p>
+        </div>
+        <div class="hub-hero__actions">
+          <button id="btn-open-rpg" class="btn btn--primary btn--lg" type="button">
+            ⚔️ Jogar Simulado RPG
+          </button>
+        </div>
+      </article>
+
+      <!-- Seção Arena de Memorização (4 Mini-Games + Maratona) -->
+      <section class="arena-hub glass-panel" aria-labelledby="arena-hub-title">
+        <div class="arena-hub__header">
+          <div>
+            <span class="arena-kicker">TREINO RÁPIDO • ARENA DE MEMORIZAÇÃO</span>
+            <h2 id="arena-hub-title" class="arena-hub__title">Gestão de Processos e Indicadores</h2>
+            <p id="mg-json-status" class="arena-hub__subtitle">Carregando banco de mini-games...</p>
+          </div>
+        </div>
+
+        <!-- Filtro de Conteúdo -->
+        <div class="filter-bar" role="group" aria-label="Filtro de Conteúdo por Área">
+          <span class="filter-bar__label">Conteúdo:</span>
+          <button class="filter-pill filter-pill--active" data-area="all" type="button">Todas as Áreas</button>
+          <button class="filter-pill" data-area="area_1" type="button">Área 1</button>
+          <button class="filter-pill" data-area="area_2" type="button">Área 2</button>
+          <button class="filter-pill" data-area="mixed" type="button">Modo Prova (Misto)</button>
+        </div>
+
+        <!-- Card Destaque: Revisar Meus Erros -->
+        <div class="error-deck-banner">
+          <div class="error-deck-banner__info">
+            <div class="error-deck-banner__title">
+              <span>🎯 Revisar Meus Erros</span>
+              <span id="error-deck-count-pill" class="error-count-pill mono">0 pendentes</span>
+            </div>
+            <p id="error-deck-desc" class="error-deck-banner__desc">
+              Nenhum erro pendente no Baralho de Erros. Continue treinando!
+            </p>
+          </div>
+          <button id="btn-review-errors-deck" class="btn btn--dragon" type="button" disabled>
+            🔥 Revisar Baralho de Erros
+          </button>
+        </div>
+
+        <!-- Grid dos 4 Mini-Games + Modo Maratona -->
+        <div class="minigames-grid">
+          <button class="mg-card" data-mode="lacuna" type="button">
+            <div class="mg-card__top">
+              <span class="mg-card__icon">✍️</span>
+              <span id="count-lacuna" class="mg-card__count mono">0 itens</span>
+            </div>
+            <h3 class="mg-card__title">1. Completa a Frase</h3>
+            <p class="mg-card__desc">Citações, definições de autores e regras de ouro com lacunas e atalhos 1–4.</p>
+          </button>
+
+          <button class="mg-card" data-mode="verdadeiro_falso" type="button">
+            <div class="mg-card__top">
+              <span class="mg-card__icon">⚡</span>
+              <span id="count-verdadeiro_falso" class="mg-card__count mono">0 itens</span>
+            </div>
+            <h3 class="mg-card__title">2. Caça-Pegadinhas</h3>
+            <p class="mg-card__desc">Visão Atual vs. Antigo Paradigma com timer opcional de 15s (atalhos V / F).</p>
+          </button>
+
+          <button class="mg-card" data-mode="match" type="button">
+            <div class="mg-card__top">
+              <span class="mg-card__icon">🔗</span>
+              <span id="count-match" class="mg-card__count mono">0 itens</span>
+            </div>
+            <h3 class="mg-card__title">3. Liga-Pares</h3>
+            <p class="mg-card__desc">Conecte modelos, fórmulas e termos às suas definições corretas.</p>
+          </button>
+
+          <button class="mg-card" data-mode="classificacao" type="button">
+            <div class="mg-card__top">
+              <span class="mg-card__icon">🏷️</span>
+              <span id="count-classificacao" class="mg-card__count mono">0 itens</span>
+            </div>
+            <h3 class="mg-card__title">4. Classificador Relâmpago</h3>
+            <p class="mg-card__desc">Classifique rapidamente atividades e conceitos (VRA, VEA, SVA e mais).</p>
+          </button>
+
+          <button class="mg-card mg-card--marathon" data-mode="maratona" type="button">
+            <div class="mg-card__top">
+              <span class="mg-card__icon">🏆</span>
+              <span id="count-maratona" class="mg-card__count mono">0 itens</span>
+            </div>
+            <h3 class="mg-card__title">5. Modo Maratona</h3>
+            <p class="mg-card__desc">Mistura aleatoriamente todos os 4 tipos em sequência para simular pressão de prova!</p>
+          </button>
+        </div>
+      </section>
+    </section>
+
+    <!-- ==================== TELA DE BRIEFING DO JOGO PRINCIPAL (RPG) ==================== -->
+    <section id="screen-start" class="screen" aria-labelledby="start-title">
+      <div class="start-card glass-panel">
+        <div class="start-top-row">
+          <div class="start-badge">SIMULADO GAMIFICADO • RPG POR TURNOS</div>
+          <button id="btn-back-from-rpg-start" class="btn btn--ghost btn--sm" type="button">← Voltar ao Menu</button>
+        </div>
+        <h2 id="start-title" class="start-title">
+          <span class="text-gradient-cyan">Helena</span> vs. <span class="text-gradient-crimson">Claudião</span>
+        </h2>
+        <p id="start-subtitle" class="start-subtitle">Carregando crônicas do simulado...</p>
+
+        <div class="start-preview-grid">
+          <div class="preview-box">
+            <div class="preview-box__label">Heroína</div>
+            <div class="preview-box__value">Helena, Estrategista Arcana</div>
+            <p class="preview-box__desc">Acumule combos para multiplicar dano. Erros ativam o Modo Revisão Inteligente.</p>
+          </div>
+          <div class="preview-box">
+            <div class="preview-box__label">Ajuda Especial (2x)</div>
+            <div class="preview-box__value">Chamado do Dragão — Cavaleiro Felipe</div>
+            <p class="preview-box__desc">Baforada de fogo que incinera alternativas erradas e revela a Dica Estratégica do Pergaminho.</p>
+          </div>
+          <div class="preview-box">
+            <div class="preview-box__label">Mecânica de Aprendizagem</div>
+            <div class="preview-box__value">Análise de Combate + Repetição Espaçada</div>
+            <p class="preview-box__desc">Explicação detalhada item a item após cada turno. Questões erradas retornam contra Claudião.</p>
+          </div>
+        </div>
+
+        <div class="modules-preview">
+          <h3 class="section-mini-title">Módulos &amp; Guardiões desta Campanha</h3>
+          <div id="start-modules-list" class="modules-preview__list"></div>
+        </div>
+
+        <div id="json-load-alert" class="alert-box hidden" role="status">
+          <span id="json-load-alert-text"></span>
+        </div>
+
+        <div class="start-actions">
+          <button id="btn-start-game" class="btn btn--primary btn--lg" type="button" disabled>
+            <span class="btn-icon">⚔️</span> Iniciar Batalha
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== TELA DE BATALHA (RPG) ==================== -->
+    <section id="screen-battle" class="screen" aria-label="Arena de Batalha RPG">
+      <header class="battle-hud glass-panel">
+        <div class="hud-left">
+          <span id="hud-module-badge" class="hud-pill hud-pill--module">Módulo 1</span>
+          <span id="hud-progress" class="hud-progress">Turno 1/6</span>
+        </div>
+        <div class="hud-right">
+          <div class="hud-score" title="Pontuação total">
+            <span class="hud-score__label">PONTOS</span>
+            <span id="hud-score-value" class="hud-score__value">0</span>
+          </div>
+          <button id="btn-battle-fullscreen" class="icon-btn" type="button" data-fullscreen-target="#screen-battle" aria-label="Ativar tela cheia" title="Ativar tela cheia" aria-pressed="false">
+            ⛶
+          </button>
+          <button id="btn-toggle-sfx" class="icon-btn" type="button" aria-label="Ativar ou silenciar efeitos sonoros" title="Som ligado">
+            🔊
+          </button>
+          <button id="btn-quit-battle" class="icon-btn" type="button" aria-label="Voltar ao menu do RPG" title="Sair da Batalha">
+            ↺
+          </button>
+        </div>
+      </header>
+
+      <div id="battle-arena" class="battle-arena glass-panel">
+        <div id="dragon-overlay" class="dragon-overlay hidden" aria-hidden="true">
+          <div class="dragon-flight">
+            <svg viewBox="0 0 360 170" class="dragon-svg" role="img" aria-label="Cavaleiro Felipe montado em um dragão">
+              <defs>
+                <linearGradient id="dragonBodyGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" stop-color="#f97316" />
+                  <stop offset="55%" stop-color="#dc2626" />
+                  <stop offset="100%" stop-color="#7f1d1d" />
+                </linearGradient>
+                <linearGradient id="fireGrad" x1="0%" y1="50%" x2="100%" y2="50%">
+                  <stop offset="0%" stop-color="#fef08a" />
+                  <stop offset="45%" stop-color="#f97316" />
+                  <stop offset="100%" stop-color="rgba(239,68,68,0)" />
+                </linearGradient>
+                <linearGradient id="wingGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" stop-color="#fb923c" stop-opacity="0.9" />
+                  <stop offset="100%" stop-color="#991b1b" stop-opacity="0.85" />
+                </linearGradient>
+              </defs>
+              <path class="dragon-fire" d="M235 66 Q290 42 355 55 Q315 74 358 84 Q295 96 235 76 Z" fill="url(#fireGrad)" />
+              <circle class="fire-spark s1" cx="290" cy="60" r="4" fill="#fde047" />
+              <circle class="fire-spark s2" cx="322" cy="74" r="3" fill="#fb923c" />
+              <circle class="fire-spark s3" cx="340" cy="58" r="2.5" fill="#fef08a" />
+              <path class="dragon-wing" d="M125 65 L72 14 L118 28 L158 10 L166 56 Z" fill="url(#wingGrad)" stroke="#fdba74" stroke-width="1.5" />
+              <path d="M22 92 Q68 110 112 88 Q155 68 195 72 Q216 74 236 68 L224 85 Q186 96 146 98 Q88 124 22 92 Z" fill="url(#dragonBodyGrad)" stroke="#fca5a5" stroke-width="1.5" />
+              <path d="M196 62 L238 56 L246 68 L226 78 L198 76 Z" fill="#dc2626" stroke="#fdba74" stroke-width="1.5" />
+              <polygon points="198,60 184,46 208,54" fill="#fef08a" />
+              <circle cx="226" cy="63" r="2.6" fill="#fef08a" />
+              <g class="knight-felipe">
+                <path d="M134 48 Q106 42 84 58 Q108 66 134 62 Z" fill="#38bdf8" />
+                <rect x="134" y="45" width="18" height="22" rx="4" fill="#cbd5e1" stroke="#38bdf8" stroke-width="1.5" />
+                <circle cx="143" cy="36" r="9" fill="#e2e8f0" stroke="#38bdf8" stroke-width="1.5" />
+                <rect x="143" y="33" width="9" height="4" rx="1" fill="#0f172a" />
+                <line x1="152" y1="50" x2="178" y2="28" stroke="#fef08a" stroke-width="3.5" stroke-linecap="round" />
+              </g>
+            </svg>
+            <div class="dragon-banner">🔥 CHAMADO DO DRAGÃO! Cavaleiro Felipe entrou em ação!</div>
+          </div>
+        </div>
+
+        <div id="damage-layer" class="damage-layer" aria-hidden="true"></div>
+
+        <div id="boss-taunt" class="boss-taunt hidden" role="status">
+          <span class="boss-taunt__speaker" id="boss-taunt-speaker">Claudião:</span>
+          <span class="boss-taunt__text" id="boss-taunt-text"></span>
+        </div>
+
+        <div class="fighters-stage">
+          <div id="fighter-helena" class="fighter fighter--hero">
+            <div class="fighter-header">
+              <div class="fighter-identity">
+                <span class="fighter-name">Helena</span>
+                <span class="fighter-role">Estrategista Arcana</span>
+              </div>
+              <div id="combo-badge" class="combo-badge combo-badge--idle" title="Sequência de acertos consecutivos">
+                COMBO <span id="combo-count">x0</span>
+              </div>
+            </div>
+
+            <div class="hp-bar-wrap" aria-label="Vida de Helena">
+              <div class="hp-bar-track">
+                <div id="helena-hp-fill" class="hp-bar-fill hp-bar-fill--hero" style="width: 100%"></div>
+              </div>
+              <div class="hp-bar-text">
+                <span>HP</span>
+                <span id="helena-hp-text" class="mono">120 / 120</span>
+              </div>
+            </div>
+
+            <div class="avatar-stage">
+              <div class="avatar-aura avatar-aura--hero"></div>
+              <svg id="svg-helena" class="character-svg character-svg--hero" viewBox="0 0 160 160" role="img" aria-label="Avatar da heroína Helena">
+                <defs>
+                  <linearGradient id="helenaCape" x1="0%" y1="0%" x2="100%" y2="100%">
+                    <stop offset="0%" stop-color="#0ea5e9" />
+                    <stop offset="100%" stop-color="#1e3a8a" />
+                  </linearGradient>
+                  <linearGradient id="helenaBlade" x1="0%" y1="0%" x2="0%" y2="100%">
+                    <stop offset="0%" stop-color="#67e8f9" />
+                    <stop offset="100%" stop-color="#0284c7" />
+                  </linearGradient>
+                </defs>
+                <ellipse cx="78" cy="145" rx="40" ry="8" fill="rgba(6,182,212,0.22)" />
+                <path d="M55 62 L32 130 L85 124 L82 62 Z" fill="url(#helenaCape)" />
+                <path d="M56 64 L96 64 L102 114 L52 114 Z" fill="#1e293b" stroke="#38bdf8" stroke-width="2" />
+                <polygon points="76,70 84,84 76,98 68,84" fill="#22d3ee" opacity="0.85" />
+                <rect x="60" y="114" width="12" height="26" rx="4" fill="#0f172a" stroke="#38bdf8" stroke-width="1.5" />
+                <rect x="80" y="114" width="12" height="26" rx="4" fill="#0f172a" stroke="#38bdf8" stroke-width="1.5" />
+                <path d="M52 38 Q44 62 52 78 L62 66 Z" fill="#a855f7" />
+                <circle cx="76" cy="42" r="19" fill="#fde68a" />
+                <path d="M56 38 Q76 16 96 38 Q88 26 76 28 Q64 26 56 38 Z" fill="#9333ea" />
+                <path d="M60 36 L92 36 L88 43 L64 43 Z" fill="#06b6d4" opacity="0.85" />
+                <circle cx="82" cy="39.5" r="2" fill="#ffffff" />
+                <g class="helena-sword">
+                  <rect x="112" y="34" width="7" height="62" rx="3" fill="url(#helenaBlade)" stroke="#cffafe" stroke-width="1" />
+                  <rect x="104" y="92" width="23" height="6" rx="2" fill="#facc15" />
+                  <rect x="112" y="98" width="7" height="14" rx="2" fill="#475569" />
+                </g>
+              </svg>
+            </div>
+          </div>
+
+          <div class="vs-divider" aria-hidden="true">
+            <span class="vs-pill">VS</span>
+          </div>
+
+          <div id="fighter-enemy" class="fighter fighter--enemy">
+            <div class="fighter-header">
+              <div class="fighter-identity fighter-identity--right">
+                <span id="enemy-name" class="fighter-name">Sentinela Booleano</span>
+                <span id="enemy-title" class="fighter-role">Guardião do Módulo</span>
+              </div>
+              <span id="enemy-shield-badge" class="shield-badge hidden" title="Há questões pendentes de Revisão Inteligente">
+                🛡️ Revisão (<span id="enemy-review-count">0</span>)
+              </span>
+            </div>
+
+            <div class="hp-bar-wrap" aria-label="Vida do Chefe">
+              <div class="hp-bar-track">
+                <div id="enemy-hp-fill" class="hp-bar-fill hp-bar-fill--enemy" style="width: 100%"></div>
+              </div>
+              <div class="hp-bar-text">
+                <span id="enemy-hp-text" class="mono">100 / 100</span>
+                <span>HP</span>
+              </div>
+            </div>
+
+            <div class="avatar-stage">
+              <div id="enemy-aura" class="avatar-aura avatar-aura--enemy"></div>
+              <div id="enemy-svg-host" class="enemy-svg-host"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <main id="question-panel" class="question-panel glass-panel">
+        <div class="question-meta">
+          <div class="question-tags">
+            <span id="q-type-badge" class="tag tag--type">Múltipla Escolha</span>
+            <span id="q-module-badge" class="tag tag--module">Lógica</span>
+            <span id="q-review-badge" class="tag tag--review hidden">♻️ Revisão Inteligente</span>
+          </div>
+
+          <button id="btn-dragon-call" class="btn btn--dragon" type="button" title="Chamar o Cavaleiro Felipe e seu Dragão">
+            <span class="dragon-btn-fire">🐉</span>
+            <span>Chamado do Dragão</span>
+            <span id="dragon-charges-badge" class="charges-pill">2/2</span>
+          </button>
+        </div>
+
+        <h2 id="q-enunciado" class="question-enunciado"></h2>
+
+        <div id="scroll-hint" class="scroll-hint hidden" role="note">
+          <div class="scroll-hint__header">
+            <span>📜 Dica Estratégica do Pergaminho (Cavaleiro Felipe)</span>
+          </div>
+          <p id="scroll-hint-text" class="scroll-hint__text"></p>
+        </div>
+
+        <div id="afirmativas-box" class="afirmativas-box hidden"></div>
+        <div id="answer-area" class="answer-area"></div>
+
+        <div id="vf-submit-bar" class="vf-submit-bar hidden">
+          <button id="btn-submit-vf" class="btn btn--primary" type="button" disabled>
+            ⚔️ Confirmar Sequência e Atacar
+          </button>
+        </div>
+      </main>
+
+      <section id="analysis-panel" class="analysis-panel glass-panel hidden" aria-live="polite">
+        <div class="analysis-header">
+          <div class="analysis-status">
+            <span id="analysis-badge" class="analysis-badge">ACERTO CRÍTICO</span>
+            <h3 id="analysis-title" class="analysis-title">Análise de Combate</h3>
+          </div>
+          <div id="analysis-combat-stats" class="analysis-combat-stats"></div>
+        </div>
+
+        <div id="analysis-review-notice" class="review-notice hidden">
+          ♻️ <strong>Modo Revisão Inteligente ativado:</strong> esta questão foi embaralhada de volta para o confronto contra <strong>Claudião</strong> para garantir que você domine o conceito antes da vitória final!
+        </div>
+
+        <div class="analysis-summary">
+          <h4>Por que esta é a resposta correta:</h4>
+          <p id="analysis-correct-summary"></p>
+        </div>
+
+        <div class="analysis-breakdown">
+          <h4>Análise item a item:</h4>
+          <ul id="analysis-items-list" class="analysis-items-list"></ul>
+        </div>
+
+        <div class="analysis-footer">
+          <button id="btn-next-turn" class="btn btn--primary btn--lg" type="button">
+            Próximo Turno →
+          </button>
+        </div>
+      </section>
+    </section>
+
+    <!-- ==================== TELA FINAL DO RPG ==================== -->
+    <section id="screen-report" class="screen" aria-labelledby="report-title">
+      <div class="report-card glass-panel">
+        <div id="report-outcome-badge" class="report-badge">VITÓRIA ÉPICA</div>
+        <h2 id="report-title" class="report-title">Claudião foi derrotado!</h2>
+        <p id="report-subtitle" class="report-subtitle"></p>
+
+        <div class="report-kpis">
+          <div class="kpi-card">
+            <span class="kpi-card__label">Pontuação Total</span>
+            <strong id="kpi-score" class="kpi-card__value mono">0</strong>
+          </div>
+          <div class="kpi-card">
+            <span class="kpi-card__label">Maior Combo</span>
+            <strong id="kpi-combo" class="kpi-card__value mono">0x</strong>
+          </div>
+          <div class="kpi-card">
+            <span class="kpi-card__label">Aproveitamento</span>
+            <strong id="kpi-accuracy" class="kpi-card__value mono">0%</strong>
+          </div>
+          <div class="kpi-card">
+            <span class="kpi-card__label">Questões Dominadas</span>
+            <strong id="kpi-mastered" class="kpi-card__value mono">0/0</strong>
+          </div>
+        </div>
+
+        <div class="report-section">
+          <h3 class="section-mini-title">Diagnóstico por Tópico</h3>
+          <div id="topic-diagnosis-list" class="topic-diagnosis-list"></div>
+        </div>
+
+        <div id="export-feedback" class="alert-box hidden" role="status"></div>
+
+        <div class="report-actions">
+          <button id="btn-review-weak" class="btn btn--dragon" type="button">
+            🎯 Revisar Pontos Fracos
+          </button>
+          <button id="btn-export-report" class="btn btn--secondary" type="button">
+            📥 Exportar Relatório (.json)
+          </button>
+          <button id="btn-restart-full" class="btn btn--primary" type="button">
+            🔄 Jogar Novamente
+          </button>
+          <button id="btn-report-to-hub" class="btn btn--ghost" type="button">
+            🏠 Menu Principal
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== ARENA DOS MINI-GAMES ==================== -->
+    <section id="screen-minigame" class="screen" aria-label="Mini-Game de Memorização">
+      <header class="mg-hud glass-panel">
+        <div class="hud-left">
+          <span id="mg-mode-badge" class="hud-pill hud-pill--module">Completa a Frase</span>
+          <span id="mg-area-badge" class="tag tag--module">Área 1</span>
+          <span id="mg-progress" class="hud-progress">1 / 3</span>
+        </div>
+        <div class="hud-right">
+          <button id="btn-mg-fullscreen" class="icon-btn" type="button" data-fullscreen-target="#screen-minigame" aria-label="Ativar tela cheia" title="Ativar tela cheia" aria-pressed="false">
+            ⛶
+          </button>
+          <button id="btn-mg-exit" class="btn btn--ghost btn--sm" type="button">← Menu Principal</button>
+        </div>
+      </header>
+
+      <!-- Barra de Timer (usada no Caça-Pegadinhas) -->
+      <div id="mg-timer-bar-box" class="mg-timer-box glass-panel hidden">
+        <div class="mg-timer-box__top">
+          <span id="mg-timer-label" class="mono">⏱️ 15s restantes</span>
+          <button id="btn-mg-timer-toggle" class="btn btn--ghost btn--sm" type="button">
+            ⏸️ Pausar / Desligar Timer
+          </button>
+        </div>
+        <div class="mg-timer-track">
+          <div id="mg-timer-fill" class="mg-timer-fill" style="width: 100%"></div>
+        </div>
+      </div>
+
+      <!-- Palco do Mini-Game -->
+      <main class="mg-stage glass-panel">
+        <div id="mg-prompt-area" class="mg-prompt-area"></div>
+        <div id="mg-interactive-area" class="mg-interactive-area"></div>
+        <div id="mg-shortcut-hint" class="mg-shortcut-hint"></div>
+      </main>
+
+      <!-- Card de Feedback do Mini-Game -->
+      <section id="mg-feedback-card" class="mg-feedback glass-panel hidden" aria-live="polite">
+        <div class="mg-feedback__head">
+          <span id="mg-feedback-badge" class="analysis-badge">ACERTO</span>
+          <span id="mg-feedback-deck-note" class="tag tag--review hidden">Adicionada ao Baralho de Erros</span>
+        </div>
+        <p id="mg-feedback-text" class="mg-feedback__text"></p>
+        <div class="mg-feedback__footer">
+          <button id="btn-mg-next" class="btn btn--primary" type="button">Próxima →</button>
+        </div>
+      </section>
+    </section>
+
+    <!-- ==================== RESUMO DA RODADA DE MINI-GAME ==================== -->
+    <section id="screen-mg-summary" class="screen" aria-labelledby="mg-summary-title">
+      <div class="report-card glass-panel">
+        <div class="report-badge report-badge--victory">TREINO CONCLUÍDO</div>
+        <h2 id="mg-summary-title" class="report-title">Rodada Finalizada!</h2>
+        <p id="mg-summary-subtitle" class="report-subtitle"></p>
+
+        <div class="report-kpis">
+          <div class="kpi-card">
+            <span class="kpi-card__label">Acertos na Rodada</span>
+            <strong id="mg-sum-correct" class="kpi-card__value mono">0/0</strong>
+          </div>
+          <div class="kpi-card">
+            <span class="kpi-card__label">Maior Combo</span>
+            <strong id="mg-sum-combo" class="kpi-card__value mono">0x</strong>
+          </div>
+          <div class="kpi-card">
+            <span class="kpi-card__label">Maestria Global</span>
+            <strong id="mg-sum-mastery" class="kpi-card__value mono">0/0</strong>
+          </div>
+          <div class="kpi-card">
+            <span class="kpi-card__label">Baralho de Erros</span>
+            <strong id="mg-sum-errors" class="kpi-card__value mono">0</strong>
+          </div>
+        </div>
+
+        <div class="report-actions">
+          <button id="btn-mg-play-again" class="btn btn--primary" type="button">🔄 Treinar Novamente</button>
+          <button id="btn-mg-back-hub" class="btn btn--ghost" type="button">🏠 Voltar ao Menu Principal</button>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <script src="app.js"></script>
+  <script src="minigames.js"></script>
+</body>
+</html>

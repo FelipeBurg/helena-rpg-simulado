@@ -1,0 +1,475 @@
+{
+  "titulo": "Arena de Memorização — Gestão de Processos e Indicadores",
+  "areas": [
+    { "id": "area_1", "nome": "Área 1 — Estratégia, Indicadores e Modelos de AD" },
+    { "id": "area_2", "nome": "Área 2 — Gerenciamento por Processos (BPM)" }
+  ],
+  "itens": [
+    {
+      "id": "mg1",
+      "area": "area_1",
+      "tipo": "lacuna",
+      "enunciado": "Segundo Hronec, medidas de desempenho são os ______ de uma organização.",
+      "alternativas": ["sinais vitais", "objetivos financeiros", "processos críticos", "controles internos"],
+      "correta": "sinais vitais",
+      "explicacao": "Hronec define que os indicadores são os sinais vitais da organização: comunicam a estratégia para baixo, os resultados dos processos para cima e o controle e melhoria dentro dos processos."
+    },
+    {
+      "id": "mg2",
+      "area": "area_1",
+      "tipo": "lacuna",
+      "enunciado": "Segundo Juran: 'Gerenciar é controlar e agir corretivamente. Sem indicadores, não há medição. Sem medição não há ______. Sem controle não há gerenciamento.'",
+      "alternativas": ["controle", "lucro", "estratégia", "qualidade"],
+      "correta": "controle",
+      "explicacao": "Pela definição de Juran, da Qualidade Total, conclui-se que o indicador é o elemento básico da gestão."
+    },
+    {
+      "id": "mg3",
+      "area": "area_1",
+      "tipo": "lacuna",
+      "enunciado": "Segundo Harrington: 'Se não puder medir, não pode controlar; se não controlar, não pode gerenciar; se não gerenciar, não pode ______.'",
+      "alternativas": ["melhorar", "lucrar", "planejar", "padronizar"],
+      "correta": "melhorar",
+      "explicacao": "Frase clássica de Harrington (1993) sobre os objetivos da medição de desempenho."
+    },
+    {
+      "id": "mg4",
+      "area": "area_1",
+      "tipo": "lacuna",
+      "enunciado": "Os objetivos podem ser traduzidos em ______ de desempenho, estando isso relacionado a 'o que medir?'.",
+      "alternativas": ["dimensões", "perspectivas", "metas", "processos"],
+      "correta": "dimensões",
+      "explicacao": "Questão clássica de prova: Dimensões respondem a 'o que medir?' (ex.: custo, qualidade, tempo); Perspectivas respondem a 'onde medir?' (ex.: clientes, processos, financeira)."
+    },
+    {
+      "id": "mg5",
+      "area": "area_1",
+      "tipo": "lacuna",
+      "enunciado": "Comparando a gestão funcional com a gestão por processos, o desdobramento de diretrizes clássico garante o ______, mas tem como grande problema potencial a falta de ______.",
+      "alternativas": [
+        "alinhamento vertical / alinhamento horizontal",
+        "alinhamento horizontal / alinhamento vertical",
+        "controle financeiro / controle operacional",
+        "desdobramento de metas / feedback"
+      ],
+      "correta": "alinhamento vertical / alinhamento horizontal",
+      "explicacao": "No GPD clássico, cada área recebe suas metas de cima para baixo (alinhamento vertical), mas falta a visão interfuncional entre setores (alinhamento horizontal)."
+    },
+    {
+      "id": "mg6",
+      "area": "area_1",
+      "tipo": "lacuna",
+      "enunciado": "'Visão financeira' é um problema dos sistemas de avaliação de desempenho. A expressão fica mais correta quando se acrescenta a palavra: 'Visão ______ financeira'.",
+      "alternativas": ["exclusivamente", "parcialmente", "historicamente", "estrategicamente"],
+      "correta": "exclusivamente",
+      "explicacao": "Questão literal da P1 23_2: a visão financeira não deve ser eliminada, mas sim deixar de ser exclusiva."
+    },
+    {
+      "id": "mg7",
+      "area": "area_1",
+      "tipo": "lacuna",
+      "enunciado": "A perspectiva proposta pelo modelo PNQ que pode estar mal classificada como perspectiva, sendo mais bem classificada como uma dimensão, é a ______.",
+      "alternativas": ["Inovação", "Responsabilidade Pública", "Aquisição e Fornecimento", "Clima Organizacional"],
+      "correta": "Inovação",
+      "explicacao": "Questão literal da P1 23_2 e P1 24_1: Inovação responde melhor a 'o que medir?' (dimensão) do que a 'onde medir?' (perspectiva)."
+    },
+    {
+      "id": "mg8",
+      "area": "area_1",
+      "tipo": "lacuna",
+      "enunciado": "A avaliação de desempenho deve ser um processo sistemático. Isso se relaciona ao antigo paradigma chamado ______.",
+      "alternativas": [
+        "Indução das medidas de desempenho pelos eventos",
+        "Estrutura Funcional",
+        "Sistemas mal dimensionados",
+        "Pequeno número de variáveis"
+      ],
+      "correta": "Indução das medidas de desempenho pelos eventos",
+      "explicacao": "Questão literal das provas P1 23_2 e P1 24_1: medir apenas quando ocorre um fato estranho ('apagar incêndio') opõe-se ao processo sistemático."
+    },
+    {
+      "id": "mg9",
+      "area": "area_1",
+      "tipo": "lacuna",
+      "enunciado": "Um dos motivos para se rever o sistema de avaliação de desempenho é buscar o término dos feudos internos. Isso se relaciona ao antigo paradigma da ______.",
+      "alternativas": [
+        "Estrutura Funcional",
+        "Visão Financeira",
+        "Falta de ligação com a estratégia",
+        "Desequilíbrio interno X externo"
+      ],
+      "correta": "Estrutura Funcional",
+      "explicacao": "Questão literal da P1 23_2 e P1 22_2: na estrutura funcional, cada setor otimiza suas próprias metas, criando feudos internos."
+    },
+    {
+      "id": "mg10",
+      "area": "area_1",
+      "tipo": "lacuna",
+      "enunciado": "O EBITDA é uma medida aproximada de geração de caixa de um negócio por partir de números do DRE que usa um regime de ______ e não de caixa.",
+      "alternativas": ["competência", "liquidez", "lucro líquido", "balanço patrimonial"],
+      "correta": "competência",
+      "explicacao": "Questão literal da P1 2018_2: a DRE segue o regime de competência, por isso o EBITDA é apenas uma aproximação da geração de caixa."
+    },
+    {
+      "id": "mg11",
+      "area": "area_1",
+      "tipo": "lacuna",
+      "enunciado": "A sigla MEIO significa Modelo de ______, e a palavra-chave que resume sua principal contribuição é ______.",
+      "alternativas": [
+        "Estratégia, Indicadores e Operações / Integração",
+        "Estratégia, Inovação e Operações / Automação",
+        "Estrutura, Indicadores e Organização / Controle",
+        "Eficiência, Indicadores e Objetivos / Padronização"
+      ],
+      "correta": "Estratégia, Indicadores e Operações / Integração",
+      "explicacao": "Questão literal da P1 2024_1 e P1 2018_2: em inglês, a sigla é OIMA."
+    },
+    {
+      "id": "mg12",
+      "area": "area_1",
+      "tipo": "lacuna",
+      "enunciado": "Com base em Sink e Tuttle, utilizando a ideia de Output e Input, a equação da Produtividade é ______.",
+      "alternativas": ["output / input", "input final / input inicial", "output final / output inicial", "input / output"],
+      "correta": "output / input",
+      "explicacao": "Questão literal da P1 23_2: Produtividade = output / input; Eficiência = input previsto / input real (ou inicial/final); Eficácia = output real / output previsto."
+    },
+    {
+      "id": "mg13",
+      "area": "area_1",
+      "tipo": "lacuna",
+      "enunciado": "Classificando os indicadores de liquidez (ILC, ILI, ILS) em ordem crescente, tem-se: ______.",
+      "alternativas": ["ILI, ILS, ILC", "ILC, ILS, ILI", "ILS, ILI, ILC", "ILI, ILC, ILS"],
+      "correta": "ILI, ILS, ILC",
+      "explicacao": "Questão literal da P1 23_2: Liquidez Imediata (só disponibilidades) ≤ Liquidez Seca (AC - Estoques) ≤ Liquidez Corrente (AC / PC)."
+    },
+    {
+      "id": "mg14",
+      "area": "area_1",
+      "tipo": "lacuna",
+      "enunciado": "Se o indicador de endividamento (geral) for maior que 1, matematicamente o Patrimônio Líquido (PL) será ______.",
+      "alternativas": ["menor que zero (negativo)", "maior que o Ativo Total", "igual ao Passivo Circulante", "positivo e crescente"],
+      "correta": "menor que zero (negativo)",
+      "explicacao": "Questão literal da P1 2024_1 e P1 2018_2: se Passivo Total / Ativo Total > 1, então PT > AT, logo PL = AT - PT < 0 (passivo a descoberto)."
+    },
+    {
+      "id": "mg15",
+      "area": "area_1",
+      "tipo": "verdadeiro_falso",
+      "rotulo_categoria": "Prova P1 — Exata",
+      "enunciado": "Normalmente numa empresa, as áreas operacionais estão cheias de gráficos, o que não é tão evidente nas áreas de apoio.",
+      "correta": true,
+      "explicacao": "Verdadeiro! Afirmativa clássica que cai repetidamente nas provas (P1 2013_1, P1 23_2, P1 24_1, P1 22_2)."
+    },
+    {
+      "id": "mg16",
+      "area": "area_1",
+      "tipo": "verdadeiro_falso",
+      "rotulo_categoria": "Pegadinha Clássica",
+      "enunciado": "Custo, Qualidade e Tempo são exemplos de perspectivas de desempenho.",
+      "correta": false,
+      "explicacao": "Falso! Custo, Qualidade e Tempo são exemplos de DIMENSÕES de desempenho ('o que medir?'), e não perspectivas ('onde medir?')."
+    },
+    {
+      "id": "mg17",
+      "area": "area_1",
+      "tipo": "verdadeiro_falso",
+      "rotulo_categoria": "Pegadinha Clássica",
+      "enunciado": "A visão financeira é um dos antigos paradigmas de desempenho. Logo, devemos considerar apenas outras perspectivas na avaliação de desempenho.",
+      "correta": false,
+      "explicacao": "Falso! A pegadinha está na palavra 'apenas'. Deve-se considerar TAMBÉM outras perspectivas, mantendo a financeira."
+    },
+    {
+      "id": "mg18",
+      "area": "area_1",
+      "tipo": "verdadeiro_falso",
+      "rotulo_categoria": "Prova P1 — Exata",
+      "enunciado": "O término dos feudos internos depende de como se estrutura o sistema de avaliação de desempenho, evitando-se colocar metas e indicadores conflitantes entre áreas.",
+      "correta": true,
+      "explicacao": "Verdadeiro! Hronec aponta o término dos feudos internos como uma das principais razões para o uso de indicadores."
+    },
+    {
+      "id": "mg19",
+      "area": "area_1",
+      "tipo": "verdadeiro_falso",
+      "rotulo_categoria": "Prova P1 — Exata",
+      "enunciado": "Os processos não substituem os setores da organização, mas devem ter primazia sobre estes.",
+      "correta": true,
+      "explicacao": "Verdadeiro! Afirmativa exata das provas (P1 2013_1 e P1): é através dos processos que se atende o cliente."
+    },
+    {
+      "id": "mg20",
+      "area": "area_1",
+      "tipo": "verdadeiro_falso",
+      "rotulo_categoria": "Pegadinha Clássica",
+      "enunciado": "A principal dificuldade de uma organização na construção de um sistema de AD é a escolha dos indicadores.",
+      "correta": false,
+      "explicacao": "Falso! A principal dificuldade NÃO é a escolha dos indicadores, mas definir o que medir alinhado à estratégia."
+    },
+    {
+      "id": "mg21",
+      "area": "area_1",
+      "tipo": "verdadeiro_falso",
+      "rotulo_categoria": "Prova P1 — Exata",
+      "enunciado": "Na visão de Processos, o alinhamento horizontal de metas e indicadores é mais importante que o alinhamento vertical.",
+      "correta": true,
+      "explicacao": "Verdadeiro! O alinhamento horizontal garante a coerência entre metas funcionais, processos interfuncionais e atendimento ao cliente."
+    },
+    {
+      "id": "mg22",
+      "area": "area_1",
+      "tipo": "verdadeiro_falso",
+      "rotulo_categoria": "Pegadinha Clássica",
+      "enunciado": "Na visão de Processos, é correto dizer que você trabalha para seu chefe.",
+      "correta": false,
+      "explicacao": "Falso! Na visão de processos, você trabalha para o cliente (interno ou externo) e para o processo."
+    },
+    {
+      "id": "mg23",
+      "area": "area_1",
+      "tipo": "verdadeiro_falso",
+      "rotulo_categoria": "Prova P1 — Exata",
+      "enunciado": "Estilo de vida e hábitos alimentares versus excesso de ácido úrico exemplificam o problema de fragmentação, ou seja, falta de relação causa-e-efeito.",
+      "correta": true,
+      "explicacao": "Verdadeiro! Exemplo real usado pelo professor em aula e cobrado literalmente nas provas."
+    },
+    {
+      "id": "mg24",
+      "area": "area_1",
+      "tipo": "verdadeiro_falso",
+      "rotulo_categoria": "Pegadinha Clássica",
+      "enunciado": "Vender ou Desenvolver Produtos é uma arte, logo é difícil de avaliar seu desempenho. Portanto, deve-se ter indicadores nos processos produtivos e não nos processos de apoio.",
+      "correta": false,
+      "explicacao": "Falso! Isso descreve o antigo paradigma 'Foco prioritário (às vezes exclusivo) nos processos produtivos/operacionais'."
+    },
+    {
+      "id": "mg25",
+      "area": "area_1",
+      "tipo": "verdadeiro_falso",
+      "rotulo_categoria": "Prova P1 — Exata",
+      "enunciado": "As organizações muitas vezes têm indicadores, mas não têm um sistema de avaliação de desempenho.",
+      "correta": true,
+      "explicacao": "Verdadeiro! Ter indicadores isolados não significa ter um sistema de medição nem um sistema de avaliação com análise e ação."
+    },
+    {
+      "id": "mg26",
+      "area": "area_1",
+      "tipo": "verdadeiro_falso",
+      "rotulo_categoria": "Pegadinha Clássica",
+      "enunciado": "Desdobrar metas período a período é o que se chama de 'desdobramento de diretrizes'.",
+      "correta": false,
+      "explicacao": "Falso! Desdobramento de diretrizes é traduzir orientações da alta direção em metas e métodos para as áreas. Desdobrar metas período a período serve para analisar a coerência das metas."
+    },
+    {
+      "id": "mg27",
+      "area": "area_1",
+      "tipo": "verdadeiro_falso",
+      "rotulo_categoria": "Prova P1 — Exata",
+      "enunciado": "Na perspectiva externa, os indicadores são de monitoramento, pois a organização está sujeita aos fatores medidos por esses índices, não tendo ação direta sobre eles.",
+      "correta": true,
+      "explicacao": "Verdadeiro! Afirmativa exata das provas P1 23_2 e P1 24-1 B."
+    },
+    {
+      "id": "mg28",
+      "area": "area_1",
+      "tipo": "verdadeiro_falso",
+      "rotulo_categoria": "Prova P1 — Exata",
+      "enunciado": "O modelo BSC procura minimizar a questão de falta de relações de causa-efeito; o modelo CI, não.",
+      "correta": true,
+      "explicacao": "Verdadeiro! O BSC usa o Mapa Estratégico para explicitar causa e efeito, enquanto o Capital Intelectual (CI) não evidencia relações de causa e efeito."
+    },
+    {
+      "id": "mg29",
+      "area": "area_1",
+      "tipo": "verdadeiro_falso",
+      "rotulo_categoria": "Modelos de AD",
+      "enunciado": "As perspectivas de desempenho 'aquisição e fornecimento' e 'responsabilidade pública' foram agregadas pelo Modelo PNQ.",
+      "correta": true,
+      "explicacao": "Verdadeiro! O PNQ expandiu as perspectivas além das 4 tradicionais do BSC."
+    },
+    {
+      "id": "mg30",
+      "area": "area_1",
+      "tipo": "verdadeiro_falso",
+      "rotulo_categoria": "Modelos de AD",
+      "enunciado": "Os dois modelos apresentados que mantêm uma visão financeira são os modelos EVA e TOC.",
+      "correta": true,
+      "explicacao": "Verdadeiro! Tanto o EVA quanto a TOC mantêm o foco nos aspectos econômico-financeiros."
+    },
+    {
+      "id": "mg31",
+      "area": "area_1",
+      "tipo": "verdadeiro_falso",
+      "rotulo_categoria": "Pegadinha Clássica",
+      "enunciado": "O modelo de avaliação de desempenho que contempla a visão de processos, porém numa lógica intrafuncional, é o BSC.",
+      "correta": false,
+      "explicacao": "Falso! O modelo que tem gestão de processos intrafuncional (de baixo para cima) é o TQM (Qualidade Total), não o BSC."
+    },
+    {
+      "id": "mg32",
+      "area": "area_1",
+      "tipo": "match",
+      "enunciado": "Conecte cada frase clássica de prova ao seu respectivo Antigo Paradigma da Medição de Desempenho:",
+      "pares": [
+        { "esquerda": "Na vida e nas empresas, nem tudo é dinheiro", "direita": "Visão Financeira" },
+        { "esquerda": "A avaliação de desempenho deve ser um processo sistemático", "direita": "Indução das medidas pelos eventos" },
+        { "esquerda": "Se não houver diretriz superior, cada gerente define seus indicadores", "direita": "Estrutura Funcional" },
+        { "esquerda": "A empresa é muito complicada para ser explicada por poucos indicadores", "direita": "Pequeno número de variáveis" }
+      ],
+      "explicacao": "Questão clássica da P1 2013_1 relacionando frases do cotidiano aos 10 Antigos Paradigmas."
+    },
+    {
+      "id": "mg33",
+      "area": "area_1",
+      "tipo": "match",
+      "enunciado": "Conecte cada modelo de avaliação de desempenho aos termos que ele adota para relações de causa e efeito:",
+      "pares": [
+        { "esquerda": "BSC", "direita": "Lagging e Leading" },
+        { "esquerda": "TQM", "direita": "Item de controle e Item de verificação" },
+        { "esquerda": "PNQ", "direita": "Outcomes e Drivers" },
+        { "esquerda": "Quantum", "direita": "Medidas de Output e Medidas do processo" }
+      ],
+      "explicacao": "Todos esses modelos estruturam relações de causa e efeito usando nomenclaturas próprias."
+    },
+    {
+      "id": "mg34",
+      "area": "area_1",
+      "tipo": "match",
+      "enunciado": "Conecte os modelos específicos e financeiros à sua principal contribuição ou característica:",
+      "pares": [
+        { "esquerda": "EVA", "direita": "Foco no acionista, custo de capital e Banco de bônus" },
+        { "esquerda": "TOC", "direita": "Medida liga-desliga: caixa; Ganho, Inventário e Despesa Operacional" },
+        { "esquerda": "CI (Capital Intelectual)", "direita": "Valor de mercado menos Valor contábil; Business Navigator" },
+        { "esquerda": "Rummler e Brache", "direita": "Três níveis: Organização, Processo e Trabalhador/Executor" }
+      ],
+      "explicacao": "Resumo das características distintivas de cada modelo cobrado na P1."
+    },
+    {
+      "id": "mg35",
+      "area": "area_1",
+      "tipo": "match",
+      "enunciado": "Conecte os três módulos do MEIO ao papel que a figura de Fatores Sistêmicos e Estruturais (Mapa do Negócio) desempenha em cada um:",
+      "pares": [
+        { "esquerda": "PE (Planejamento Estratégico)", "direita": "Usado na etapa de Análise do Ambiente" },
+        { "esquerda": "AD (Avaliação de Desempenho)", "direita": "Ajuda na definição de Perspectivas de Desempenho ('onde medir?')" },
+        { "esquerda": "GP (Gerenciamento por Processos)", "direita": "Mostra que atores externos influenciam os processos internos" }
+      ],
+      "explicacao": "Questão recorrente nas provas P1 23_2, P1 22_2 e P1 2018_2."
+    },
+    {
+      "id": "mg36",
+      "area": "area_1",
+      "tipo": "classificacao",
+      "enunciado": "Classifique o conceito: Custo, Qualidade, Tempo e Inovação.",
+      "opcoes": ["Dimensão ('o que medir?')", "Perspectiva ('onde medir?')"],
+      "correta": "Dimensão ('o que medir?')",
+      "explicacao": "Dimensões definem O QUE será medido (Custo, Qualidade, Tempo, Inovação); Perspectivas definem ONDE medir."
+    },
+    {
+      "id": "mg37",
+      "area": "area_1",
+      "tipo": "classificacao",
+      "enunciado": "Classifique o nível de maturidade: 'Coleta e acompanha os dados medidos, observando variâncias e desvios, mas ainda sem julgar frente aos objetivos estratégicos'.",
+      "opcoes": ["Apenas Indicadores", "Sistema de Medição de Desempenho", "Sistema de Avaliação de Desempenho"],
+      "correta": "Sistema de Medição de Desempenho",
+      "explicacao": "Indicadores = dados isolados; Sistema de Medição = coleta/acompanhamento; Sistema de Avaliação = analisa frente às metas e dispara ações."
+    },
+    {
+      "id": "mg38",
+      "area": "area_2",
+      "tipo": "lacuna",
+      "enunciado": "Segundo Harrington, em média o processo de produção responde por apenas ______ do valor do produto e a área de serviços é ______ constituída por processos empresariais.",
+      "alternativas": ["10% / 100%", "50% / 50%", "30% / 80%", "20% / 90%"],
+      "correta": "10% / 100%",
+      "explicacao": "Por isso Harrington destaca que os processos empresariais (e não apenas a fábrica) concentram enorme potencial de ganho."
+    },
+    {
+      "id": "mg39",
+      "area": "area_2",
+      "tipo": "lacuna",
+      "enunciado": "O objetivo da Análise do Valor Agregado (AVA) é aumentar o valor (VRA) pela otimização das atividades ______ e pela minimização ou eliminação das atividades ______.",
+      "alternativas": ["VEA / SVA", "SVA / VEA", "VRA / VEA", "SVA / VRA"],
+      "correta": "VEA / SVA",
+      "explicacao": "VRA = manter; VEA (Valor Empresarial Agregado) = otimizar; SVA (Sem Valor Agregado) = minimizar ou eliminar."
+    },
+    {
+      "id": "mg40",
+      "area": "area_2",
+      "tipo": "lacuna",
+      "enunciado": "Na etapa de Implantação das Mudanças (To-Do) no Gerenciamento por Processos: 'Esta etapa não é o FIM; é o ______!'",
+      "alternativas": ["INÍCIO", "CONTROLE", "DIAGNÓSTICO", "RESULTADO"],
+      "correta": "INÍCIO",
+      "explicacao": "Frase destacada nos Slides A2 e no resumo de P2: implantar mudanças inicia o ciclo contínuo de acompanhamento e padronização."
+    },
+    {
+      "id": "mg41",
+      "area": "area_2",
+      "tipo": "verdadeiro_falso",
+      "rotulo_categoria": "Área 2 — Processos",
+      "enunciado": "Caso haja gestão funcional com metas por setor, quem vai perder é o cliente.",
+      "correta": true,
+      "explicacao": "Verdadeiro! O cliente é atendido por processos horizontais que cruzam setores e é afetado pelo pior desempenho ao longo do fluxo."
+    },
+    {
+      "id": "mg42",
+      "area": "area_2",
+      "tipo": "verdadeiro_falso",
+      "rotulo_categoria": "Área 2 — Harrington",
+      "enunciado": "Segundo Harrington, a probabilidade de se perder um cliente em função de um mau atendimento é cinco vezes maior do que perdê-lo por causa de produtos defeituosos.",
+      "correta": true,
+      "explicacao": "Verdadeiro! Citação direta de Harrington (1993) reforçando a importância dos processos empresariais de atendimento."
+    },
+    {
+      "id": "mg43",
+      "area": "area_2",
+      "tipo": "match",
+      "enunciado": "Conecte cada letra da ferramenta de caracterização SIPOC à sua pergunta-chave:",
+      "pares": [
+        { "esquerda": "S (Supplier)", "direita": "De quem e de que este processo depende?" },
+        { "esquerda": "I (Input)", "direita": "De que a atividade precisa para ser executada?" },
+        { "esquerda": "P (Process)", "direita": "O que é feito nesta etapa?" },
+        { "esquerda": "O (Output) e C (Customer)", "direita": "O que o processo produz e quem recebe o resultado?" }
+      ],
+      "explicacao": "O SIPOC (ou FESPC em português) define os limites e elementos básicos antes do mapeamento."
+    },
+    {
+      "id": "mg44",
+      "area": "area_2",
+      "tipo": "match",
+      "enunciado": "Conecte cada tipo de fluxograma à sua principal característica:",
+      "pares": [
+        { "esquerda": "Fluxograma de blocos", "direita": "Sem raias, mostra apenas a sequência" },
+        { "esquerda": "Fluxograma funcional (setorial)", "direita": "Sequência de atividades e setores" },
+        { "esquerda": "Fluxo-cronograma", "direita": "Sequência de atividades, setores e tempos de execução" },
+        { "esquerda": "Fluxograma físico (geográfico)", "direita": "Sequência física (layout) de atividades" }
+      ],
+      "explicacao": "Classificação exata apresentada nos Slides A2 e no resumo de P2."
+    },
+    {
+      "id": "mg45",
+      "area": "area_2",
+      "tipo": "classificacao",
+      "enunciado": "Na Análise do Valor Agregado (AVA), classifique: 'Contabilidade ou atividade necessária ao controle do processo que não agrega valor diretamente ao cliente'.",
+      "opcoes": ["VRA - Manter", "VEA - Otimizar", "SVA - Minimizar/Eliminar"],
+      "correta": "VEA - Otimizar",
+      "explicacao": "VEA (Valor Empresarial Agregado) não agrega valor direto ao cliente, mas é necessária ao negócio/processo — deve ser otimizada."
+    },
+    {
+      "id": "mg46",
+      "area": "area_2",
+      "tipo": "classificacao",
+      "enunciado": "Na Análise do Valor Agregado (AVA), classifique: 'Instalar um elevador para transportar papéis entre os 20 andares de um escritório novo (automatizar o inútil)'.",
+      "opcoes": ["VRA - Manter", "VEA - Otimizar", "SVA - Minimizar/Eliminar"],
+      "correta": "SVA - Minimizar/Eliminar",
+      "explicacao": "Exemplo clássico de aula (automatizar o inútil): transporte desnecessário de papéis é SVA e deve ser eliminado antes de automatizar."
+    },
+    {
+      "id": "mg47",
+      "area": "area_2",
+      "tipo": "classificacao",
+      "enunciado": "No Levantamento das Principais Questões (Formulário 2-17), classifique a gravidade: 'Praticamente inviabiliza o fluxo do processo'.",
+      "opcoes": ["Alta Gravidade", "Média Gravidade", "Baixa Gravidade"],
+      "correta": "Alta Gravidade",
+      "explicacao": "Alta = praticamente inviabiliza o fluxo; Média = interrompe momentaneamente; Baixa = atrapalha um pouco."
+    }
+  ]
+}

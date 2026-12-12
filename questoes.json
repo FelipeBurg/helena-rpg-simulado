@@ -1,0 +1,1246 @@
+{
+"titulo_simulado": "Princesa Elfo Helena em busca da aprovação",
+"materia": "Gerenciamento de Processos e Indicadores de Desempenho",
+"descricao": "Campanha preparatória completa reunindo todas as 36 questões dos Simulados 1, 2 e 3 (Áreas 1 e 2) adaptadas para enfrentar os Guardiões dos Processos e o temido Claudião.",
+"modulos": [
+{
+"id": "modulo_1",
+"nome": "Fundamentos do MEIO e Paradigmas de AD",
+"chefe": {
+"nome": "Arconte dos Indicadores",
+"titulo": "Guardião da Área 1 - Estratégia e AD",
+"tipo_visual": "sentinel",
+"chefe_final": false,
+"falas": [
+"Indicador sem estratégia não tem vida própria!",
+"Vamos ver se você sabe diferenciar Perspectiva de Dimensão!"
+]
+}
+},
+{
+"id": "modulo_2",
+"nome": "Modelos de Avaliação e Indicadores Financeiros",
+"chefe": {
+"nome": "Oráculo do Balanço Patrimonial",
+"titulo": "Guardião da Área 1 - Modelos e Finanças",
+"tipo_visual": "architect",
+"chefe_final": false,
+"falas": [
+"Visão exclusivamente financeira é armadilha de iniciante!",
+"Cuidado com o Passivo a Descoberto e os cálculos de liquidez!"
+]
+}
+},
+{
+"id": "modulo_3",
+"nome": "Gestão por Processos (BPM) e Mapeamento",
+"chefe": {
+"nome": "Sentinela do Fluxo Interfuncional",
+"titulo": "Guardião da Área 2 - BPM e SIPOC",
+"tipo_visual": "sentinel",
+"chefe_final": false,
+"falas": [
+"Na visão de processos, não perguntamos quem errou, mas o que permitiu o erro!",
+"Se você não conhece suas fronteiras SIPOC, não passará daqui!"
+]
+}
+},
+{
+"id": "modulo_final",
+"nome": "Análise de Valor, Ferramentas e Melhoria Contínua",
+"chefe": {
+"nome": "Claudião, o Carrasco do Exame",
+"titulo": "Chefe Final da Banca Examinadora",
+"tipo_visual": "claudiao",
+"chefe_final": true,
+"falas": [
+"Automatizar o inútil é o destino de quem não analisa o processo antes!",
+"Chegou a hora da verdade, Helena! Será que você sobrevive às pegadinhas de VRA, VEA e SVA?"
+]
+}
+}
+],
+"questoes": [
+{
+"id": "q1",
+"modulo_id": "modulo_1",
+"tipo": "afirmativas",
+"enunciado": "Em relação aos fundamentos de Avaliação de Desempenho (AD) e Modelos de Gestão, analise as afirmativas a seguir:",
+"afirmativas": [
+{
+"romano": "I",
+"texto": "Na perspectiva externa, os indicadores são de monitoramento, pois a organização está sujeita aos fatores medidos por esses índices, não tendo ação direta sobre eles."
+},
+{
+"romano": "II",
+"texto": "A principal dificuldade de uma organização na construção de um sistema de Avaliação de Desempenho (AD) é a escolha dos indicadores."
+},
+{
+"romano": "III",
+"texto": "O modelo BSC procura minimizar a questão de falta de relações de causa-efeito; o modelo CI, não."
+}
+],
+"alternativas": [
+{
+"letra": "A",
+"texto": "Apenas I e II estão corretas."
+},
+{
+"letra": "B",
+"texto": "Apenas I e III estão corretas."
+},
+{
+"letra": "C",
+"texto": "Apenas II e III estão corretas."
+},
+{
+"letra": "D",
+"texto": "I, II e III estão corretas."
+}
+],
+"resposta_correta": "B",
+"dica_pergaminho": "Lembre-se: antes de escolher 'como medir' (indicadores), o maior desafio estratégico é definir 'o quê medir'. Além disso, pense no Mapa Estratégico do BSC.",
+"explicacao_detalhada": {
+"resumo_correta": "Apenas as afirmativas I e III estão corretas, pois a maior dificuldade na AD é definir 'o quê medir' alinhado à estratégia, e não apenas escolher fórmulas de indicadores.",
+"afirmativas": {
+"I": "Correta. Na perspectiva externa (macroambiente), a organização apenas monitora as variáveis, pois não possui controle direto sobre elas.",
+"II": "Incorreta! A principal dificuldade na construção de um sistema de AD não é escolher os indicadores, mas sim definir 'o quê medir' e alinhar ao Planejamento Estratégico.",
+"III": "Correta. O Balanced Scorecard (BSC) explicita as relações de causa e efeito por meio do Mapa Estratégico, ao contrário do modelo de Capital Intelectual (CI)."
+},
+"alternativas": {
+"A": "Incorreta, pois a afirmativa II é falsa e a III é verdadeira.",
+"B": "Correta! Apenas I e III refletem corretamente os conceitos de Avaliação de Desempenho.",
+"C": "Incorreta, pois II é falsa e I é verdadeira.",
+"D": "Incorreta, pois a afirmativa II contém um erro clássico."
+}
+}
+},
+{
+"id": "q2",
+"modulo_id": "modulo_1",
+"tipo": "afirmativas",
+"enunciado": "Sobre a teoria de Avaliação de Desempenho, desdobramento de metas e modelos clássicos, julgue as afirmativas:",
+"afirmativas": [
+{
+"romano": "I",
+"texto": "Pela definição de Juran, da Qualidade Total, pode-se concluir que o indicador é o elemento básico da gestão."
+},
+{
+"romano": "II",
+"texto": "O modelo que apresenta um indicador liga-desliga também considera relações de causa-efeito."
+},
+{
+"romano": "III",
+"texto": "Desdobrar metas período a período é o que se chama de 'desdobramento de diretrizes'."
+}
+],
+"alternativas": [
+{
+"letra": "A",
+"texto": "Apenas I está correta."
+},
+{
+"letra": "B",
+"texto": "Apenas I e II estão corretas."
+},
+{
+"letra": "C",
+"texto": "Apenas II e III estão corretas."
+},
+{
+"letra": "D",
+"texto": "I, II e III estão corretas."
+}
+],
+"resposta_correta": "A",
+"dica_pergaminho": "Juran dizia que gerenciar é controlar e agir sobre desvios, o que exige medição. Já o 'liga-desliga' refere-se à Teoria das Restrições (TOC) e desdobrar no tempo serve apenas para checar coerência.",
+"explicacao_detalhada": {
+"resumo_correta": "Apenas a afirmativa I é verdadeira, conforme os fundamentos de Juran sobre controle e medição.",
+"afirmativas": {
+"I": "Correta. Pela abordagem de Juran na Qualidade Total, controlar implica medir, tornando o indicador o elemento básico da gestão.",
+"II": "Incorreta! O modelo com indicador liga-desliga é a Teoria das Restrições (TOC - fluxo de caixa), que não modela relações de causa-efeito.",
+"III": "Incorreta! Desdobrar metas período a período serve para analisar coerência temporal; desdobramento de diretrizes é traduzir metas e métodos pelos níveis da organização."
+},
+"alternativas": {
+"A": "Correta! Somente a afirmativa I está de acordo com a teoria.",
+"B": "Incorreta, pois a afirmativa II é falsa.",
+"C": "Incorreta, pois II e III são falsas.",
+"D": "Incorreta, pois II e III apresentam definições trocadas."
+}
+}
+},
+{
+"id": "q3",
+"modulo_id": "modulo_1",
+"tipo": "multipla_escolha",
+"enunciado": "O que significa a sigla MEIO (ou OIMA, em inglês) estudada na disciplina e qual é a palavra-chave que resume sua principal contribuição?",
+"alternativas": [
+{
+"letra": "A",
+"texto": "Modelo de Estrutura Interna Operacional; palavra-chave: Padronização."
+},
+{
+"letra": "B",
+"texto": "Modelo de Estratégia, Indicadores e Operações; palavra-chave: Integração."
+},
+{
+"letra": "C",
+"texto": "Mapeamento Estratégico de Indicadores Organizacionais; palavra-chave: Controle."
+},
+{
+"letra": "D",
+"texto": "Matriz de Eficiência e Inovação Operacional; palavra-chave: Produtividade."
+}
+],
+"resposta_correta": "B",
+"dica_pergaminho": "O modelo une três grandes pilares da gestão: o Planejamento Estratégico, a Avaliação de Desempenho e o Gerenciamento de Processos.",
+"explicacao_detalhada": {
+"resumo_correta": "MEIO significa Modelo de Estratégia, Indicadores e Operações, e sua principal contribuição é a Integração entre PE, AD e GP.",
+"itens": {
+"A": "Incorreta. A sigla não se refere a Estrutura Interna Operacional nem tem como foco principal a padronização.",
+"B": "Correta! MEIO (Modelo de Estratégia, Indicadores e Operações) tem como palavra-chave a Integração entre Planejamento Estratégico, Avaliação de Desempenho e Gerenciamento de Processos.",
+"C": "Incorreta. Não significa Mapeamento Estratégico de Indicadores Organizacionais.",
+"D": "Incorreta. A sigla não corresponde a Matriz de Eficiência e Inovação."
+}
+}
+},
+{
+"id": "q4",
+"modulo_id": "modulo_1",
+"tipo": "vf_sequencia",
+"enunciado": "Sobre a diferença conceitual entre Perspectiva de desempenho e Dimensão de desempenho, julgue as sentenças a seguir como Verdadeiro (V) ou Falso (F):",
+"sentencas": [
+{
+"id": 1,
+"texto": "Perspectiva de desempenho responde à pergunta 'onde medir?', tendo como exemplos Empresa, Negócio, Processos e Clientes.",
+"correta": true
+},
+{
+"id": 2,
+"texto": "Dimensão de desempenho responde à pergunta 'o quê medir?', tendo como exemplos Custo, Qualidade, Tempo e Flexibilidade.",
+"correta": true
+},
+{
+"id": 3,
+"texto": "Custo, Qualidade e Tempo são exemplos clássicos de perspectivas de desempenho segundo o modelo Quantum.",
+"correta": false
+}
+],
+"dica_pergaminho": "Associe Perspectiva ao 'lugar/lente' (onde olhar) e Dimensão ao 'atributo/critério' (o que avaliar dentro daquele lugar).",
+"explicacao_detalhada": {
+"resumo_correta": "A sequência correta é V, V, F. Perspectiva indica 'onde medir' e Dimensão indica 'o quê medir'.",
+"sentencas": {
+"1": "Verdadeira. Perspectiva responde a 'onde medir?' (ex.: Empresa, Negócio, Processos, Atividades; ou Financeira, Clientes, Processos Internos, Aprendizado).",
+"2": "Verdadeira. Dimensão responde a 'o quê medir?' (ex.: Custo, Qualidade, Tempo, Flexibilidade, Produtividade, Inovação).",
+"3": "Falsa! Custo, Qualidade e Tempo são dimensões de desempenho (o quê medir), e não perspectivas."
+}
+}
+},
+{
+"id": "q5",
+"modulo_id": "modulo_1",
+"tipo": "multipla_escolha",
+"enunciado": "Comparando a gestão funcional tradicional com a gestão por processos, o desdobramento de diretrizes clássico garante o ________________, mas tem como grande problema potencial a falta de ________________.",
+"alternativas": [
+{
+"letra": "A",
+"texto": "alinhamento horizontal / alinhamento vertical."
+},
+{
+"letra": "B",
+"texto": "controle financeiro / redução de custos."
+},
+{
+"letra": "C",
+"texto": "alinhamento vertical / alinhamento horizontal."
+},
+{
+"letra": "D",
+"texto": "foco no cliente / desdobramento estratégico."
+}
+],
+"resposta_correta": "C",
+"dica_pergaminho": "Pense na hierarquia de cima para baixo (diretoria -> gerência -> operação) versus a integração lateral entre departamentos diferentes.",
+"explicacao_detalhada": {
+"resumo_correta": "O desdobramento clássico garante o alinhamento vertical dentro de cada setor, mas sofre com a falta de alinhamento horizontal entre as áreas.",
+"itens": {
+"A": "Incorreta. Os termos estão invertidos; a hierarquia tradicional promove o alinhamento vertical.",
+"B": "Incorreta. Não se trata especificamente de controle financeiro versus custos.",
+"C": "Correta! O desdobramento funcional tradicional garante o alinhamento vertical (de cima para baixo nos departamentos), mas gera falta de alinhamento horizontal (visão interfuncional de ponta a ponta).",
+"D": "Incorreta. A gestão funcional peca justamente pela falta de foco integrado no cliente."
+}
+}
+},
+{
+"id": "q6",
+"modulo_id": "modulo_1",
+"tipo": "multipla_escolha",
+"enunciado": "As frases: 'Impressiona a quantidade de enfartados fazendo atividade física' e 'Depois da casa arrombada, surgem as grades e o sistema de alarme' ilustram qual antigo paradigma da Avaliação de Desempenho?",
+"alternativas": [
+{
+"letra": "A",
+"texto": "Visão exclusivamente financeira de curto prazo."
+},
+{
+"letra": "B",
+"texto": "Indução das medidas de desempenho pelos eventos."
+},
+{
+"letra": "C",
+"texto": "Excessiva geração de indicadores operacionais."
+},
+{
+"letra": "D",
+"texto": "Desdobramento isolado por unidades funcionais."
+}
+],
+"resposta_correta": "B",
+"dica_pergaminho": "Observe o padrão das duas frases: a ação ou medição só acontece de forma reativa depois que um problema grave já ocorreu.",
+"explicacao_detalhada": {
+"resumo_correta": "Trata-se do paradigma da 'Indução das medidas de desempenho pelos eventos', onde a organização só passa a medir algo reativamente após uma crise ou falha.",
+"itens": {
+"A": "Incorreta. As frases não tratam de indicadores contábeis ou financeiros.",
+"B": "Correta! A indução das medidas pelos eventos ocorre quando a empresa cria indicadores de forma reativa apenas depois que falhas ou crises acontecem, em vez de seguir um processo sistemático.",
+"C": "Incorreta. O foco das analogias é o momento reativo em que se decide agir/medir.",
+"D": "Incorreta. Não aborda a divisão departamental."
+}
+}
+},
+{
+"id": "q7",
+"modulo_id": "modulo_1",
+"tipo": "afirmativas",
+"enunciado": "Analise as afirmativas sobre paradigmas tradicionais, desdobramento de metas e Qualidade Total (TQM):",
+"afirmativas": [
+{
+"romano": "I",
+"texto": "Normalmente numa empresa, as áreas operacionais estão cheias de gráficos, o que não é tão evidente nas áreas de apoio."
+},
+{
+"romano": "II",
+"texto": "Numa visão tradicional, indicadores e metas são desdobrados por área; logo, se todos os setores alcançarem suas metas, o cliente estará necessariamente atendido."
+},
+{
+"romano": "III",
+"texto": "O modelo que contempla a visão de processos, porém numa lógica intrafuncional, é a Qualidade Total (TQM)."
+}
+],
+"alternativas": [
+{
+"letra": "A",
+"texto": "Apenas I e II estão corretas."
+},
+{
+"letra": "B",
+"texto": "Apenas I e III estão corretas."
+},
+{
+"letra": "C",
+"texto": "Apenas II e III estão corretas."
+},
+{
+"letra": "D",
+"texto": "I, II e III estão corretas."
+}
+],
+"resposta_correta": "B",
+"dica_pergaminho": "Se compras economiza comprando matéria-prima barata e produção bate meta sem qualidade, o cliente fica satisfeito? Pense nisso para julgar o item II.",
+"explicacao_detalhada": {
+"resumo_correta": "Apenas I e III são verdadeiras. Na visão departamental tradicional, cada setor pode bater sua meta isolada e ainda assim prejudicar o cliente final.",
+"afirmativas": {
+"I": "Correta. As áreas fabris/operacionais costumam ter forte cultura de medição visual (gráficos), diferentemente das áreas administrativas/de apoio.",
+"II": "Incorreta! Na visão funcional tradicional, a otimização isolada das metas de cada departamento pode gerar conflitos entre áreas e deixar o cliente mal atendido por falta de alinhamento horizontal.",
+"III": "Correta. O TQM introduz o olhar sobre processos, mas permanece predominantemente dentro das fronteiras de cada função (lógica intrafuncional)."
+},
+"alternativas": {
+"A": "Incorreta, pois a afirmativa II é falsa.",
+"B": "Correta! Apenas I e III estão corretas.",
+"C": "Incorreta, pois II é falsa e I é verdadeira.",
+"D": "Incorreta, pois a afirmativa II representa justamente a falha da gestão funcional."
+}
+}
+},
+{
+"id": "q8",
+"modulo_id": "modulo_1",
+"tipo": "vf_sequencia",
+"enunciado": "Sobre o papel dos indicadores, o modelo PNQ e as reuniões de avaliação, julgue as sentenças em Verdadeiro (V) ou Falso (F):",
+"sentencas": [
+{
+"id": 1,
+"texto": "A frase 'Indicador não tem vida própria' significa que ele precisa da estratégia para nascer e dos processos como substrato.",
+"correta": true
+},
+{
+"id": 2,
+"texto": "No modelo PNQ, a 'Inovação' é proposta como uma perspectiva, mas conceitualmente responde a 'o quê medir?', sendo mais bem classificada como uma dimensão de desempenho.",
+"correta": true
+},
+{
+"id": 3,
+"texto": "A reunião de avaliação chamada de 'putz' é recomendada na disciplina por ser altamente estruturada, sistemática e objetiva.",
+"correta": false
+}
+],
+"dica_pergaminho": "O nome 'reunião putz' já entrega seu caráter informal de surpresa diante de um problema não acompanhado sistematicamente.",
+"explicacao_detalhada": {
+"resumo_correta": "A sequência correta é V, V, F. Indicadores dependem da estratégia e dos processos; Inovação atua como dimensão; e a reunião 'putz' é criticada pela falta de estrutura.",
+"sentencas": {
+"1": "Verdadeira. Indicadores isolados não geram gestão; eles nascem dos objetivos do Planejamento Estratégico e refletem o comportamento dos processos.",
+"2": "Verdadeira. Embora apareça como perspectiva no PNQ, 'Inovação' define o atributo avaliado ('o quê medir?'), caracterizando uma dimensão.",
+"3": "Falsa! A reunião 'putz' é criticada justamente por não ser estruturada nem sistemática, carecendo de objetividade e gerando feedback meramente subjetivo."
+}
+}
+},
+{
+"id": "q9",
+"modulo_id": "modulo_2",
+"tipo": "afirmativas",
+"enunciado": "Em relação aos Modelos de Avaliação de Desempenho (PNQ, Quantum, TQM, EVA e TOC), analise as afirmativas:",
+"afirmativas": [
+{
+"romano": "I",
+"texto": "As perspectivas de desempenho 'aquisição e fornecimento' e 'responsabilidade pública' foram agregadas pelo Modelo PNQ."
+},
+{
+"romano": "II",
+"texto": "As dimensões do modelo Quantum são Qualidade, Custo e Tempo. No TQM se agrega ainda moral e segurança."
+},
+{
+"romano": "III",
+"texto": "Os dois modelos apresentados que mantêm uma visão financeira são os modelos EVA e TOC."
+}
+],
+"alternativas": [
+{
+"letra": "A",
+"texto": "Apenas I e II estão corretas."
+},
+{
+"letra": "B",
+"texto": "Apenas I e III estão corretas."
+},
+{
+"letra": "C",
+"texto": "Apenas II e III estão corretas."
+},
+{
+"letra": "D",
+"texto": "I, II e III estão corretas."
+}
+],
+"resposta_correta": "D",
+"dica_pergaminho": "Relembre o tripé clássico do Quantum (Hronec) e como o Prêmio Nacional da Qualidade (PNQ) expandiu as perspectivas além do BSC tradicional.",
+"explicacao_detalhada": {
+"resumo_correta": "Todas as três afirmativas (I, II e III) são verdadeiras e sintetizam as características específicas de cada modelo estudado.",
+"afirmativas": {
+"I": "Correta. O Modelo PNQ agregou perspectivas mais amplas, incluindo aquisição/fornecimento e responsabilidade pública.",
+"II": "Correta. O modelo Quantum baseia-se em Qualidade, Custo e Tempo, enquanto o TQM adiciona moral e segurança.",
+"III": "Correta. Tanto o EVA (Economic Value Added) quanto a TOC (Teoria das Restrições) mantêm forte orientação financeira."
+},
+"alternativas": {
+"A": "Incorreta, pois a III também está correta.",
+"B": "Incorreta, pois a II também está correta.",
+"C": "Incorreta, pois a I também está correta.",
+"D": "Correta! Todas as afirmações descrevem fielmente os modelos da Área 1."
+}
+}
+},
+{
+"id": "q10",
+"modulo_id": "modulo_2",
+"tipo": "multipla_escolha",
+"enunciado": "A perspectiva externa (Fatores Sistêmicos / Macroambiente) advém diretamente de qual modelo clássico de avaliação de desempenho?",
+"alternativas": [
+{
+"letra": "A",
+"texto": "EVA (Economic Value Added)"
+},
+{
+"letra": "B",
+"texto": "TOC (Teoria das Restrições)"
+},
+{
+"letra": "C",
+"texto": "BSC (Balanced Scorecard)"
+},
+{
+"letra": "D",
+"texto": "Nenhuma das alternativas anteriores."
+}
+],
+"resposta_correta": "D",
+"dica_pergaminho": "Pegadinha clássica de prova! Nenhum dos modelos famosos de AD (nem BSC, nem EVA, nem Sink & Tuttle) trazia originalmente a perspectiva externa.",
+"explicacao_detalhada": {
+"resumo_correta": "Nenhuma das alternativas! A perspectiva externa não advém de modelos clássicos de AD, tendo sido incorporada no MEIO a partir da análise ambiental do Planejamento Estratégico.",
+"itens": {
+"A": "Incorreta. O EVA foca na geração de riqueza financeira para o acionista.",
+"B": "Incorreta. A TOC foca nos gargalos internos e no ganho financeiro operacional.",
+"C": "Incorreta. O BSC tradicional possui 4 perspectivas (Financeira, Clientes, Processos Internos, Aprendizado e Crescimento), sem perspectiva macroambiental.",
+"D": "Correta! A perspectiva externa (fatores sistêmicos) não vem desses modelos de AD, sendo trazida ao MEIO pela análise ambiental do Planejamento Estratégico."
+}
+}
+},
+{
+"id": "q11",
+"modulo_id": "modulo_2",
+"tipo": "multipla_escolha",
+"enunciado": "A estrutura dos Fatores Sistêmicos e Estruturais (Mapa do Negócio) apoia cada um dos três elementos do MEIO. Assinale a alternativa que preenche corretamente os papéis no PE, na AD e no GP, respectivamente:",
+"alternativas": [
+{
+"letra": "A",
+"texto": "PE: definição de metas; AD: escolha de fórmulas; GP: padronização."
+},
+{
+"letra": "B",
+"texto": "PE: análise do ambiente; AD: definição de perspectivas de desempenho; GP: identificação de processos."
+},
+{
+"letra": "C",
+"texto": "PE: desdobramento vertical; AD: dimensões de desempenho; GP: redução de custos."
+},
+{
+"letra": "D",
+"texto": "PE: análise SWOT interna; AD: indicadores financeiros; GP: fluxogramas."
+}
+],
+"resposta_correta": "B",
+"dica_pergaminho": "Lembre-se de que na Avaliação de Desempenho o Mapa do Negócio ajuda a responder 'onde medir?'.",
+"explicacao_detalhada": {
+"resumo_correta": "O Mapa do Negócio apoia o PE na análise do ambiente, a AD na definição de perspectivas ('onde medir?') e o GP na identificação dos processos influenciados por atores externos.",
+"itens": {
+"A": "Incorreta. Esses não são os papéis estruturais do Mapa do Negócio nos três pilares do MEIO.",
+"B": "Correta! No PE apoia a análise do ambiente; na AD ajuda na definição de perspectivas de desempenho ('onde medir?'); e no GP mostra como os atores externos influenciam os processos internos.",
+"C": "Incorreta. O Mapa do Negócio define perspectivas ('onde medir?'), não dimensões ('o quê medir?').",
+"D": "Incorreta. Os fatores sistêmicos tratam do ambiente externo e atores, não apenas de SWOT interna."
+}
+}
+},
+{
+"id": "q12",
+"modulo_id": "modulo_2",
+"tipo": "vf_sequencia",
+"enunciado": "Com base no modelo de Sink e Tuttle e nas definições de Output e Input, julgue as equações abaixo como Verdadeiro (V) ou Falso (F):",
+"sentencas": [
+{
+"id": 1,
+"texto": "Produtividade = Output / Input.",
+"correta": true
+},
+{
+"id": 2,
+"texto": "Eficiência = Input previsto (ou final) / Input real (ou inicial).",
+"correta": true
+},
+{
+"id": 3,
+"texto": "Eficácia = Input real / Output esperado.",
+"correta": false
+}
+],
+"dica_pergaminho": "Produtividade relaciona saída por entrada; Eficiência compara recursos (inputs); Eficácia compara resultados alcançados versus resultados planejados (outputs).",
+"explicacao_detalhada": {
+"resumo_correta": "A sequência correta é V, V, F. Eficácia mede o atingimento de resultados, sendo calculada pela razão entre Output obtido e Output esperado.",
+"sentencas": {
+"1": "Verdadeira. Produtividade é a relação direta entre o que foi produzido (Output) e os recursos consumidos (Input).",
+"2": "Verdadeira. Eficiência compara o consumo de recursos previstos em relação aos recursos realmente utilizados.",
+"3": "Falsa! Eficácia avalia o alcance das metas de saída: Eficácia = Output obtido (ou final) / Output esperado (ou inicial)."
+}
+}
+},
+{
+"id": "q13",
+"modulo_id": "modulo_2",
+"tipo": "multipla_escolha",
+"enunciado": "Sobre o modelo EVA (Economic Value Added) e os 4 elementos facilitadores do modelo Quantum (Hronec), assinale a alternativa correta:",
+"alternativas": [
+{
+"letra": "A",
+"texto": "O EVA foca nos clientes e sua ideia central é a satisfação; os facilitadores do Quantum são Custo, Qualidade, Tempo e Inovação."
+},
+{
+"letra": "B",
+"texto": "O EVA foca nos acionistas/sócios (lucro residual após custo de oportunidade do capital); os 4 facilitadores do Quantum são Comunicação, Treinamento, Recompensas e Benchmarking."
+},
+{
+"letra": "C",
+"texto": "O EVA foca nos fornecedores; os 4 facilitadores do Quantum são Planejamento, Execução, Verificação e Ação."
+},
+{
+"letra": "D",
+"texto": "O EVA elimina a necessidade de indicadores financeiros; os 4 facilitadores do Quantum são Liderança, Estratégia, Pessoas e Processos."
+}
+],
+"resposta_correta": "B",
+"dica_pergaminho": "Diferencie as 'dimensões' do Quantum (Qualidade, Custo, Tempo) dos seus 'facilitadores' organizacionais.",
+"explicacao_detalhada": {
+"resumo_correta": "O EVA foca no acionista e no lucro residual, enquanto os 4 facilitadores do Modelo Quantum são Comunicação, Treinamento, Recompensas e Benchmarking.",
+"itens": {
+"A": "Incorreta. O EVA é voltado ao acionista, e Custo, Qualidade e Tempo são dimensões do Quantum, não facilitadores.",
+"B": "Correta! O EVA mede a riqueza gerada aos acionistas descontado o custo de oportunidade do capital, e os 4 facilitadores do Quantum são Comunicação, Treinamento, Recompensas e Benchmarking.",
+"C": "Incorreta. Planejamento, Execução, Verificação e Ação correspondem ao ciclo PDCA.",
+"D": "Incorreta. O EVA é justamente um indicador puramente financeiro."
+}
+}
+},
+{
+"id": "q14",
+"modulo_id": "modulo_2",
+"tipo": "multipla_escolha",
+"enunciado": "'Visão financeira' é apontada como um problema dos sistemas tradicionais de avaliação de desempenho. Qual única palavra deve ser acrescentada a essa expressão para torná-la tecnicamente correta?",
+"alternativas": [
+{
+"letra": "A",
+"texto": "Parcial (Visão parcialmente financeira)."
+},
+{
+"letra": "B",
+"texto": "Exclusivamente (Visão exclusivamente financeira)."
+},
+{
+"letra": "C",
+"texto": "Operacional (Visão financeira operacional)."
+},
+{
+"letra": "D",
+"texto": "Retrospectiva (Visão financeira retrospectiva)."
+}
+],
+"resposta_correta": "B",
+"dica_pergaminho": "A dimensão financeira é indispensável para qualquer empresa sobreviver; o erro está em olhar SOMENTE para ela.",
+"explicacao_detalhada": {
+"resumo_correta": "A palavra exata é 'Exclusivamente', pois o problema não é ter indicadores financeiros, mas usá-los de forma exclusiva ignorando clientes, processos e aprendizado.",
+"itens": {
+"A": "Incorreta. Não é o termo técnico enfatizado na crítica aos sistemas tradicionais.",
+"B": "Correta! 'Visão exclusivamente financeira' expressa o real problema: desprezar outras perspectivas e dimensões necessárias à sustentabilidade do negócio.",
+"C": "Incorreta. Indicadores financeiros são tipicamente globais/estratégicos, não apenas operacionais.",
+"D": "Incorreta. Embora indicadores financeiros olhem para o passado, a palavra-chave cobrada na disciplina é 'Exclusivamente'."
+}
+}
+},
+{
+"id": "q15",
+"modulo_id": "modulo_2",
+"tipo": "multipla_escolha",
+"enunciado": "Sabendo-se que o Índice de Liquidez Corrente (ILC) de uma empresa é igual a 2,40, que o Índice de Liquidez Seca (ILS) é 1,60 e que o valor dos Estoques é R$ 64.000,00, quais são respectivamente os valores do Passivo Circulante (PC), do Ativo Circulante (AC) e do Capital Circulante Líquido (CCL)?",
+"alternativas": [
+{
+"letra": "A",
+"texto": "PC = R$ 64.000,00; AC = R$ 153.600,00; CCL = R$ 89.600,00."
+},
+{
+"letra": "B",
+"texto": "PC = R$ 80.000,00; AC = R$ 192.000,00; CCL = R$ 112.000,00."
+},
+{
+"letra": "C",
+"texto": "PC = R$ 100.000,00; AC = R$ 240.000,00; CCL = R$ 140.000,00."
+},
+{
+"letra": "D",
+"texto": "PC = R$ 80.000,00; AC = R$ 128.000,00; CCL = R$ 48.000,00."
+}
+],
+"resposta_correta": "B",
+"dica_pergaminho": "A diferença entre ILC (AC/PC) e ILS ((AC - Estoques)/PC) é exatamente igual a Estoques / PC!",
+"explicacao_detalhada": {
+"resumo_correta": "Subtraindo ILS de ILC, temos 2,40 - 1,60 = 0,80 = Estoques/PC, o que resulta em PC = R$ 80.000,00, AC = R$ 192.000,00 e CCL = R$ 112.000,00.",
+"itens": {
+"A": "Incorreta. Confunde o valor dos estoques com o valor do Passivo Circulante.",
+"B": "Correta! ILC - ILS = 2,40 - 1,60 = 0,80 = 64.000 / PC -> PC = R$ 80.000,00. Logo, AC = 2,40 x 80.000 = R$ 192.000,00 e CCL = AC - PC = 192.000 - 80.000 = R$ 112.000,00.",
+"C": "Incorreta. Erro na divisão 64.000 / 0,80.",
+"D": "Incorreta. Calculou o AC multiplicando pelo ILS (1,60) em vez do ILC (2,40)."
+}
+}
+},
+{
+"id": "q16",
+"modulo_id": "modulo_2",
+"tipo": "multipla_escolha",
+"enunciado": "Dado um Patrimônio Líquido (PL) de R$ 300.000,00 em 2025, tendo-se um índice de Imobilização deste PL de 50%, qual era o PL do ano anterior (2024), assumindo-se que não houve variação no Ativo Imobilizado e que o índice de Imobilização do PL em 2024 era de 60%?",
+"alternativas": [
+{
+"letra": "A",
+"texto": "R$ 150.000,00"
+},
+{
+"letra": "B",
+"texto": "R$ 180.000,00"
+},
+{
+"letra": "C",
+"texto": "R$ 250.000,00"
+},
+{
+"letra": "D",
+"texto": "R$ 360.000,00"
+}
+],
+"resposta_correta": "C",
+"dica_pergaminho": "Primeiro descubra o valor fixo do Ativo Imobilizado usando os dados de 2025 (Imob_PL = Imobilizado / PL). Depois use esse mesmo Imobilizado na fórmula de 2024.",
+"explicacao_detalhada": {
+"resumo_correta": "O Ativo Imobilizado é de R$ 150.000,00 (50% de R$ 300.000,00). Mantendo o Imobilizado constante em 2024 com índice de 60%, o PL de 2024 era R$ 250.000,00.",
+"itens": {
+"A": "Incorreta. R$ 150.000,00 é o valor do Ativo Imobilizado, e não do PL de 2024.",
+"B": "Incorreta. Erro ao multiplicar 300.000 por 0,60.",
+"C": "Correta! Imobilizado = 0,50 x 300.000 = R$ 150.000,00. Em 2024: 0,60 = 150.000 / PL_2024 -> PL_2024 = 150.000 / 0,60 = R$ 250.000,00.",
+"D": "Incorreta. Erro na regra de três inversa."
+}
+}
+},
+{
+"id": "q17",
+"modulo_id": "modulo_2",
+"tipo": "vf_sequencia",
+"enunciado": "Sobre a interpretação dos indicadores financeiro-contábeis de liquidez e endividamento, julgue as sentenças a seguir como Verdadeiro (V) ou Falso (F):",
+"sentencas": [
+{
+"id": 1,
+"texto": "A ordem crescente dos indicadores de liquidez de curto prazo é: ILI < ILS < ILC.",
+"correta": true
+},
+{
+"id": 2,
+"texto": "Entre uma vinícola e um supermercado, a vinícola pode operar com liquidez mais baixa devido ao seu alto giro de estoque e vendas à vista.",
+"correta": false
+},
+{
+"id": 3,
+"texto": "Se o indicador de Endividamento Geral (Passivo Total / Ativo Total) for maior que 1, o Patrimônio Líquido (PL) será matematicamente negativo (Passivo a Descoberto).",
+"correta": true
+}
+],
+"dica_pergaminho": "Lembre-se da equação fundamental da contabilidade: Ativo Total = Passivo Total + Patrimônio Líquido. E compare o tempo de maturação de um vinho com o giro de gôndola de um supermercado.",
+"explicacao_detalhada": {
+"resumo_correta": "A sequência correta é V, F, V. Quem opera com liquidez mais baixa é o supermercado (giro rápido), e não a vinícola.",
+"sentencas": {
+"1": "Verdadeira. A Liquidez Imediata (ILI) considera apenas disponibilidades, a Seca (ILS) exclui estoques e a Corrente (ILC) inclui todo o Ativo Circulante, logo ILI < ILS < ILC.",
+"2": "Falsa! É o supermercado que pode operar com liquidez mais baixa por ter alto giro de estoque, vendas à vista e prazo maior com fornecedores; a vinícola tem ciclo longo de maturação.",
+"3": "Verdadeira. Como AT = PT + PL, se PT / AT > 1, então PT > AT, obrigando o PL a ser menor que zero (Passivo a Descoberto)."
+}
+}
+},
+{
+"id": "q18",
+"modulo_id": "modulo_3",
+"tipo": "afirmativas",
+"enunciado": "Sobre a transição da Gestão Funcional tradicional para a Gestão por Processos (BPM), analise as afirmativas:",
+"afirmativas": [
+{
+"romano": "I",
+"texto": "Na visão de processos, diante de um erro, busca-se primeiro identificar 'quem cometeu o erro' para substituir ou punir o responsável."
+},
+{
+"romano": "II",
+"texto": "Os processos não substituem os setores (funções) da organização, mas devem ter primazia sobre estes na definição de metas e indicadores."
+},
+{
+"romano": "III",
+"texto": "Na gestão por processos, o foco passa a ser a eficácia na orientação ao cliente, integrando atividades interfuncionais."
+}
+],
+"alternativas": [
+{
+"letra": "A",
+"texto": "Apenas I e II estão corretas."
+},
+{
+"letra": "B",
+"texto": "Apenas I e III estão corretas."
+},
+{
+"letra": "C",
+"texto": "Apenas II e III estão corretas."
+},
+{
+"letra": "D",
+"texto": "I, II e III estão corretas."
+}
+],
+"resposta_correta": "C",
+"dica_pergaminho": "Na cultura de processos, a pergunta diante de uma falha não é 'quem?', mas sim 'o que no fluxo permitiu que a falha ocorresse?'.",
+"explicacao_detalhada": {
+"resumo_correta": "Apenas II e III estão corretas. A gestão por processos foca na melhoria do sistema e não na punição individual de pessoas.",
+"afirmativas": {
+"I": "Incorreta! Na visão de processos pergunta-se 'o que permitiu que o erro ocorresse?', focando nas falhas do processo e não em culpar indivíduos.",
+"II": "Correta. Os departamentos funcionais continuam existindo como centros de competência, mas os processos têm primazia na definição de metas e indicadores.",
+"III": "Correta. O BPM orienta a organização horizontalmente para gerar valor e eficácia ao cliente."
+},
+"alternativas": {
+"A": "Incorreta, pois a afirmativa I descreve a cultura punitiva tradicional, e não o BPM.",
+"B": "Incorreta, pois I é falsa e II é verdadeira.",
+"C": "Correta! Apenas II e III representam os princípios do Gerenciamento por Processos.",
+"D": "Incorreta, pois a afirmativa I é falsa."
+}
+}
+},
+{
+"id": "q19",
+"modulo_id": "modulo_3",
+"tipo": "multipla_escolha",
+"enunciado": "Qual a diferença fundamental entre um Processo Primário e um Processo de Apoio na arquitetura organizacional?",
+"alternativas": [
+{
+"letra": "A",
+"texto": "Processos primários são exclusivamente financeiros; processos de apoio envolvem a diretoria."
+},
+{
+"letra": "B",
+"texto": "Processo primário toca diretamente o cliente externo (se falhar, o cliente percebe imediatamente); processo de apoio suporta internamente os processos primários."
+},
+{
+"letra": "C",
+"texto": "Processos primários ocorrem apenas na fábrica; processos de apoio ocorrem apenas no relacionamento direto com o consumidor."
+},
+{
+"letra": "D",
+"texto": "Processos de apoio geram receita direta; processos primários apenas reduzem custos internos."
+}
+],
+"resposta_correta": "B",
+"dica_pergaminho": "Pense na linha de frente versus bastidores: se o processo de vendas falhar, o cliente vê na hora; se o RH atrasar um treinamento interno, o cliente só sente indiretamente.",
+"explicacao_detalhada": {
+"resumo_correta": "Processos primários entregam valor diretamente ao cliente externo (ex.: vendas, entrega), enquanto processos de apoio dão suporte interno aos primários (ex.: RH, TI).",
+"itens": {
+"A": "Incorreta. Contabilidade e finanças são exemplos típicos de processos de apoio, não primários.",
+"B": "Correta! O processo primário toca diretamente o cliente externo (ex.: atendimento, vendas, entrega) e sua falha é percebida imediatamente; já o processo de apoio suporta os primários (ex.: RH, TI, contabilidade).",
+"C": "Incorreta. O relacionamento com o consumidor é justamente um processo primário.",
+"D": "Incorreta. Os papéis estão invertidos."
+}
+}
+},
+{
+"id": "q20",
+"modulo_id": "modulo_3",
+"tipo": "multipla_escolha",
+"enunciado": "Nos casos reais discutidos em aula sobre falhas em processos interfuncionais (como a Emergência Hospitalar, a Mala da Disney e o Escritório de 20 andares), qual lição gerencial está corretamente associada ao seu respectivo caso?",
+"alternativas": [
+{
+"letra": "A",
+"texto": "Emergência Hospitalar: pedir exames padrão antes da consulta médica reduz o tempo de espera e o tempo de ciclo total do paciente."
+},
+{
+"letra": "B",
+"texto": "Escritório de 20 andares: instalar um elevador exclusivo para transportar formulários em papel eliminou completamente o desperdício do processo."
+},
+{
+"letra": "C",
+"texto": "Mala da Disney: cada setor deve otimizar suas próprias metas isoladas sem compartilhar informações com a logística."
+},
+{
+"letra": "D",
+"texto": "Emergência Hospitalar: o tempo de processamento médico era o único gargalo, não havendo filas ou esperas entre setores."
+}
+],
+"resposta_correta": "A",
+"dica_pergaminho": "Lembre-se do conceito de 'automatizar o inútil' no prédio de 20 andares e de como antecipar etapas paralelas na emergência acelera o fluxo.",
+"explicacao_detalhada": {
+"resumo_correta": "Na emergência hospitalar, como 90% dos casos exigiam os mesmos exames, antecipar o pedido antes da consulta reduziu drasticamente o tempo de ciclo.",
+"itens": {
+"A": "Correta! Como os médicos pediam os mesmos exames em 90% dos casos somente após a consulta, antecipar o pedido reduziu a espera e o tempo de ciclo.",
+"B": "Incorreta. O elevador de papéis é o exemplo clássico de 'automatizar o inútil', pois os documentos nem precisavam existir.",
+"C": "Incorreta. O caso da mala da Disney mostra justamente a integração interligada entre setores para tornar o processo à prova de falhas.",
+"D": "Incorreta. O problema principal era justamente o tempo de espera/ciclo causado pela sequência ineficiente."
+}
+}
+},
+{
+"id": "q21",
+"modulo_id": "modulo_3",
+"tipo": "multipla_escolha",
+"enunciado": "No método de Gerenciamento por Processos do MEIO, qual é a ordem lógica correta das 6 fases principais?",
+"alternativas": [
+{
+"letra": "A",
+"texto": "Priorização -> Configuração -> Análise -> Descrição -> Padronização -> Melhoria."
+},
+{
+"letra": "B",
+"texto": "Configuração -> Priorização -> Descrição -> Análise -> Melhoria -> Padronização."
+},
+{
+"letra": "C",
+"texto": "Descrição -> Configuração -> Priorização -> Melhoria -> Análise -> Padronização."
+},
+{
+"letra": "D",
+"texto": "Configuração -> Descrição -> Análise -> Priorização -> Padronização -> Melhoria."
+}
+],
+"resposta_correta": "B",
+"dica_pergaminho": "Primeiro você identifica o portfólio (Configuração) e escolhe os mais críticos (Priorização); só então mapeia o atual (Descrição), diagnostica (Análise), redesenha (Melhoria) e normatiza (Padronização).",
+"explicacao_detalhada": {
+"resumo_correta": "A sequência lógica do método BPM no MEIO é: 1. Configuração -> 2. Priorização -> 3. Descrição -> 4. Análise -> 5. Melhoria -> 6. Padronização.",
+"itens": {
+"A": "Incorreta. Não se prioriza antes de configurar/identificar os processos, nem se padroniza antes de melhorar.",
+"B": "Correta! Primeiro configura-se a arquitetura, priorizam-se os processos críticos, descreve-se o As-Is, analisa-se, implanta-se a melhoria e por fim padroniza-se.",
+"C": "Incorreta. A configuração e priorização antecedem o mapeamento detalhado (descrição) para evitar gastar esforço em processos não críticos.",
+"D": "Incorreta. A padronização é a etapa final após a melhoria, para estabilizar o novo patamar."
+}
+}
+},
+{
+"id": "q22",
+"modulo_id": "modulo_3",
+"tipo": "multipla_escolha",
+"enunciado": "Na etapa de Configuração, utiliza-se a ferramenta SIPOC para caracterizar os processos. O que significa cada letra da sigla SIPOC e qual sua principal função?",
+"alternativas": [
+{
+"letra": "A",
+"texto": "Strategy, Indicators, Planning, Operations, Control — serve para calcular indicadores financeiros."
+},
+{
+"letra": "B",
+"texto": "Suppliers, Inputs, Process, Outputs, Customers — serve para definir claramente as fronteiras do processo (onde começa e onde termina)."
+},
+{
+"letra": "C",
+"texto": "Systems, Integration, People, Organization, Culture — serve para alinhar o RH à estratégia."
+},
+{
+"letra": "D",
+"texto": "Standards, Inspection, Production, Optimization, Cycle — serve para medir o tempo de ciclo."
+}
+],
+"resposta_correta": "B",
+"dica_pergaminho": "A ferramenta mapeia quem fornece as entradas, o que é transformado e quem recebe as saídas.",
+"explicacao_detalhada": {
+"resumo_correta": "SIPOC significa Suppliers (Fornecedores), Inputs (Entradas), Process (Processo), Outputs (Saídas) e Customers (Clientes), delimitando as fronteiras do processo.",
+"itens": {
+"A": "Incorreta. Os termos não correspondem à sigla SIPOC.",
+"B": "Correta! Suppliers, Inputs, Process, Outputs e Customers definem claramente as fronteiras do processo (início, transformação e fim).",
+"C": "Incorreta. Não se trata de cultura organizacional.",
+"D": "Incorreta. Não é uma sigla para inspeção de produção."
+}
+}
+},
+{
+"id": "q23",
+"modulo_id": "modulo_3",
+"tipo": "afirmativas",
+"enunciado": "Sobre os tipos de fluxogramas utilizados no Mapeamento de Processos, analise as afirmativas:",
+"afirmativas": [
+{
+"romano": "I",
+"texto": "O Diagrama de Blocos apresenta apenas a sequência linear de atividades, sem raias setoriais nem losangos de decisão."
+},
+{
+"romano": "II",
+"texto": "O Fluxograma Funcional (ou setorial) organiza as atividades em raias que representam os diferentes setores/áreas envolvidos no processo."
+},
+{
+"romano": "III",
+"texto": "O Fluxo-cronograma acrescenta ao fluxograma funcional a dimensão de tempo de execução das atividades."
+}
+],
+"alternativas": [
+{
+"letra": "A",
+"texto": "Apenas I e II estão corretas."
+},
+{
+"letra": "B",
+"texto": "Apenas I e III estão corretas."
+},
+{
+"letra": "C",
+"texto": "Apenas II e III estão corretas."
+},
+{
+"letra": "D",
+"texto": "I, II e III estão corretas."
+}
+],
+"resposta_correta": "D",
+"dica_pergaminho": "Observe a evolução de complexidade: blocos simples -> raias de departamentos -> adição do eixo de tempo.",
+"explicacao_detalhada": {
+"resumo_correta": "Todas as três afirmativas (I, II e III) descrevem corretamente a evolução e as características dos fluxogramas na etapa de Descrição.",
+"afirmativas": {
+"I": "Correta. O Diagrama de Blocos oferece uma visão macro e linear, sem raias nem decisões.",
+"II": "Correta. O Fluxograma Funcional utiliza raias (swimlanes) para evidenciar as interfaces e passagens de bastão entre setores.",
+"III": "Correta. O Fluxo-cronograma incorpora o eixo temporal ao fluxograma funcional, permitindo visualizar gargalos e esperas."
+},
+"alternativas": {
+"A": "Incorreta, pois III também é verdadeira.",
+"B": "Incorreta, pois II também é verdadeira.",
+"C": "Incorreta, pois I também é verdadeira.",
+"D": "Correta! Todas as definições estão exatas."
+}
+}
+},
+{
+"id": "q24",
+"modulo_id": "modulo_3",
+"tipo": "multipla_escolha",
+"enunciado": "Na etapa de Priorização de Processos (Formulário 2-11), quais elementos são comumente cruzados com os processos da empresa para definir quais processos críticos devem ser melhorados primeiro?",
+"alternativas": [
+{
+"letra": "A",
+"texto": "Apenas o custo da folha de pagamento e a quantidade de funcionários por departamento."
+},
+{
+"letra": "B",
+"texto": "Os Fatores Críticos de Sucesso (análise de Slack) e os Pontos Fracos / Questões da Matriz SWOT (além dos objetivos estratégicos do PE)."
+},
+{
+"letra": "C",
+"texto": "Exclusivamente o índice de liquidez imediata e o endividamento geral."
+},
+{
+"letra": "D",
+"texto": "O número de páginas dos manuais internos e a antiguidade dos equipamentos."
+}
+],
+"resposta_correta": "B",
+"dica_pergaminho": "A priorização conecta a operacionalização dos processos às urgências estratégicas vindas do Planejamento Estratégico (SWOT e Slack).",
+"explicacao_detalhada": {
+"resumo_correta": "Cruza-se o impacto dos processos com os Fatores Críticos de Sucesso (Slack), os Pontos Fracos/Questões da SWOT e os objetivos estratégicos do PE.",
+"itens": {
+"A": "Incorreta. Tamanho da equipe não define criticidade estratégica.",
+"B": "Correta! O cruzamento entre processos, Fatores Críticos de Sucesso (Slack), Pontos Fracos da SWOT e objetivos do PE aponta onde a melhoria trará maior impacto estratégico.",
+"C": "Incorreta. Índices contábeis globais não identificam qual processo específico priorizar.",
+"D": "Incorreta. Volume de documentação não é critério estratégico de priorização."
+}
+}
+},
+{
+"id": "q25",
+"modulo_id": "modulo_3",
+"tipo": "multipla_escolha",
+"enunciado": "O que diferencia um sistema de avaliação apenas por indicadores globais da avaliação combinada com indicadores por processo, e por que avaliar apenas de forma global é insuficiente?",
+"alternativas": [
+{
+"letra": "A",
+"texto": "Indicadores globais são ilegais; indicadores por processo são obrigatórios por normas contábeis."
+},
+{
+"letra": "B",
+"texto": "Avaliar apenas de forma global impede identificar onde o problema está ocorrendo; indicadores por processo localizam gargalos e interfaces que falham."
+},
+{
+"letra": "C",
+"texto": "Indicadores por processo dispensam completamente o acompanhamento do lucro ou faturamento global da empresa."
+},
+{
+"letra": "D",
+"texto": "Indicadores globais medem apenas o curto prazo operacional, enquanto indicadores por processo medem apenas o macroambiente externo."
+}
+],
+"resposta_correta": "B",
+"dica_pergaminho": "Um indicador global (como queda no lucro ou reclamações gerais) avisa que há febre, mas não mostra qual órgão está inflamado.",
+"explicacao_detalhada": {
+"resumo_correta": "A avaliação puramente global não aponta a causa nem o local da falha, enquanto indicadores por processo localizam gargalos e orientam melhorias concretas.",
+"itens": {
+"A": "Incorreta. Não há obrigação legal contábil para indicadores de processo.",
+"B": "Correta! Sem indicadores por processo, sabe-se que o resultado global caiu, mas não se identifica qual processo ou interface interfuncional está falhando.",
+"C": "Incorreta. O ideal é a combinação entre indicadores globais e indicadores por processo.",
+"D": "Incorreta. Os papéis estão trocados; o macroambiente é medido por indicadores externos de monitoramento."
+}
+}
+},
+{
+"id": "q26",
+"modulo_id": "modulo_4",
+"tipo": "multipla_escolha",
+"enunciado": "Na etapa de Análise do Valor Agregado (AVA), as atividades de um subprocesso são classificadas em VRA, VEA e SVA. Qual alternativa apresenta o significado correto e a respectiva ação gerencial para cada sigla?",
+"alternativas": [
+{
+"letra": "A",
+"texto": "VRA (Valor Real Agregado -> Manter); VEA (Valor Empresarial Agregado -> Otimizar); SVA (Sem Valor Agregado -> Eliminar)."
+},
+{
+"letra": "B",
+"texto": "VRA (Valor Rápido Atual -> Otimizar); VEA (Valor Externo Adicional -> Manter); SVA (Sistema de Valor Ativo -> Eliminar)."
+},
+{
+"letra": "C",
+"texto": "VRA (Valor Real Agregado -> Eliminar); VEA (Valor Empresarial Agregado -> Manter); SVA (Sem Valor Agregado -> Otimizar)."
+},
+{
+"letra": "D",
+"texto": "VRA (Valor Residual Anual -> Manter); VEA (Valor Estratégico Alto -> Manter); SVA (Sem Valor Agregado -> Manter)."
+}
+],
+"resposta_correta": "A",
+"dica_pergaminho": "O cliente paga pelo VRA; a empresa/lei exige o VEA (como emitir nota fiscal); ninguém precisa do SVA (como filas e retrabalhos).",
+"explicacao_detalhada": {
+"resumo_correta": "VRA agrega valor ao cliente (Manter); VEA é necessário à empresa/legislação (Otimizar); SVA é desperdício puro (Eliminar).",
+"itens": {
+"A": "Correta! VRA (Valor Real Agregado) deve ser mantido/potencializado; VEA (Valor Empresarial Agregado) deve ser otimizado/reduzido ao mínimo necessário; SVA (Sem Valor Agregado) deve ser eliminado.",
+"B": "Incorreta. Os significados das siglas estão inventados.",
+"C": "Incorreta. As ações gerenciais estão invertidas.",
+"D": "Incorreta. Atividades SVA jamais devem ser mantidas."
+}
+}
+},
+{
+"id": "q27",
+"modulo_id": "modulo_4",
+"tipo": "vf_sequencia",
+"enunciado": "Observe três atividades de um subprocesso de compras e julgue como Verdadeiro (V) ou Falso (F) a classificação na Análise do Valor Agregado e sua ação gerencial:",
+"sentencas": [
+{
+"id": 1,
+"texto": "'Aguardar assinatura física de 3 gerentes em formulário impresso' classifica-se como SVA e deve ser Eliminada.",
+"correta": true
+},
+{
+"id": 2,
+"texto": "'Registrar nota fiscal no sistema contábil para fins fiscais' classifica-se como VEA e deve ser Otimizada.",
+"correta": true
+},
+{
+"id": 3,
+"texto": "'Especificar tecnicamente e entregar o produto conforme pedido do cliente' classifica-se como VEA e deve ser Eliminada.",
+"correta": false
+}
+],
+"dica_pergaminho": "Pergunte-se: 'O cliente final pagaria a mais por essa etapa?'. Se sim, é VRA. Se não, mas a Receita Federal ou o controle interno exige, é VEA.",
+"explicacao_detalhada": {
+"resumo_correta": "A sequência correta é V, V, F. Entregar o produto conforme especificado pelo cliente é VRA (Valor Real Agregado) e deve ser Mantido.",
+"sentencas": {
+"1": "Verdadeira. Espera burocrática por assinaturas físicas não agrega valor ao cliente nem é exigência essencial (SVA -> Eliminar).",
+"2": "Verdadeira. Obrigações fiscais e contábeis não geram valor direto percebido pelo cliente, mas são necessárias à empresa (VEA -> Otimizar).",
+"3": "Falsa! Especificar e entregar o produto conforme o pedido gera valor direto ao cliente, sendo VRA (Valor Real Agregado) e devendo ser Mantida."
+}
+}
+},
+{
+"id": "q28",
+"modulo_id": "modulo_4",
+"tipo": "multipla_escolha",
+"enunciado": "Qual a diferença entre Tempo de Processamento e Tempo de Ciclo na análise de processos, e por que é importante compará-los?",
+"alternativas": [
+{
+"letra": "A",
+"texto": "Tempo de Processamento é o tempo total com filas e esperas; Tempo de Ciclo é apenas o tempo efetivo de trabalho."
+},
+{
+"letra": "B",
+"texto": "Tempo de Processamento é o tempo efetivo de execução/agregação de valor; Tempo de Ciclo é o tempo total do início ao fim (incluindo esperas, filas e retrabalhos), revelando gargalos e desperdícios."
+},
+{
+"letra": "C",
+"texto": "Ambos são sinônimos exatos e, segundo Harrington, o tempo de processamento representa 95% do tempo de ciclo."
+},
+{
+"letra": "D",
+"texto": "Tempo de Ciclo mede apenas processos de apoio, enquanto Tempo de Processamento mede processos primários."
+}
+],
+"resposta_correta": "B",
+"dica_pergaminho": "Segundo Harrington, o tempo em que realmente se agrega valor (VRA) costuma ser cerca de apenas 5% do tempo total que o pedido passa dentro da empresa!",
+"explicacao_detalhada": {
+"resumo_correta": "Tempo de Processamento é o trabalho efetivo; Tempo de Ciclo inclui todas as esperas e filas. Compará-los expõe desperdícios ocultos no fluxo.",
+"itens": {
+"A": "Incorreta. Os conceitos estão invertidos.",
+"B": "Correta! Tempo de Processamento é a execução efetiva; Tempo de Ciclo é o tempo decorrido total (incluindo filas e retrabalhos). Segundo Harrington, o VRA costuma ser ~5% do tempo de ciclo.",
+"C": "Incorreta. O VRA representa cerca de 5% do tempo de ciclo, não 95%.",
+"D": "Incorreta. Ambos se aplicam a qualquer processo."
+}
+}
+},
+{
+"id": "q29",
+"modulo_id": "modulo_4",
+"tipo": "multipla_escolha",
+"enunciado": "Na fase de Análise da Qualidade dos processos, qual alternativa descreve corretamente duas ferramentas básicas da qualidade (Hronec/Ishikawa)?",
+"alternativas": [
+{
+"letra": "A",
+"texto": "Gráfico de Pareto prioriza causas raízes pelos 6Ms; Diagrama de Ishikawa aplica a regra 80/20."
+},
+{
+"letra": "B",
+"texto": "Gráfico de Pareto prioriza os problemas/causas mais frequentes ou de maior impacto (regra 80/20); Diagrama de Ishikawa (Causa e Efeito / 6Ms) investiga as causas raízes de um problema."
+},
+{
+"letra": "C",
+"texto": "SIPOC mede a liquidez corrente; Matriz SWOT substitui o fluxograma funcional."
+},
+{
+"letra": "D",
+"texto": "Diagrama de Ishikawa serve apenas para calcular o tempo de ciclo; Pareto serve para calcular o EVA."
+}
+],
+"resposta_correta": "B",
+"dica_pergaminho": "Pareto separa os 'poucos vitais dos muitos triviais' (80/20), enquanto a Espinha de Peixe (Ishikawa) organiza causas em Método, Máquina, Medida, Mão de obra, Material e Meio ambiente.",
+"explicacao_detalhada": {
+"resumo_correta": "Pareto prioriza os problemas de maior impacto (80/20) e Ishikawa estrutura a investigação das causas raízes através dos 6Ms.",
+"itens": {
+"A": "Incorreta. As definições das duas ferramentas foram trocadas.",
+"B": "Correta! O Gráfico de Pareto aplica o princípio 80/20 para priorizar problemas/causas de maior impacto, e o Diagrama de Ishikawa (Espinha de Peixe / 6Ms) investiga as causas raízes.",
+"C": "Incorreta. Mistura ferramentas sem relação com suas funções reais.",
+"D": "Incorreta. Nenhuma das duas ferramentas realiza cálculos financeiros ou de tempo."
+}
+}
+},
+{
+"id": "q30",
+"modulo_id": "modulo_4",
+"tipo": "multipla_escolha",
+"enunciado": "Dentre os Princípios Básicos para Melhoria de Processos (Harrington), assinale a alternativa que NÃO corresponde a um princípio recomendado:",
+"alternativas": [
+{
+"letra": "A",
+"texto": "Eliminação da burocracia e da duplicidade de atividades."
+},
+{
+"letra": "B",
+"texto": "Tornar o processo à prova de erros e simplificar fluxos."
+},
+{
+"letra": "C",
+"texto": "Automatizar imediatamente todas as atividades atuais antes de analisá-las ou simplificá-las."
+},
+{
+"letra": "D",
+"texto": "Redução do tempo de ciclo, padronização e parceria com fornecedores."
+}
+],
+"resposta_correta": "C",
+"dica_pergaminho": "Lembre-se do alerta do Claudião e do exemplo do escritório de 20 andares: o que acontece se você coloca tecnologia em um processo ruim?",
+"explicacao_detalhada": {
+"resumo_correta": "Automatizar antes de analisar e simplificar gera o erro clássico de 'automatizar o inútil', tornando o desperdício mais rápido e caro.",
+"itens": {
+"A": "Incorreta (é um princípio válido). Eliminar burocracia e duplicidade é essencial na melhoria de processos.",
+"B": "Incorreta (é um princípio válido). Poka-yoke (à prova de erros) e simplificação são pilares de Harrington.",
+"C": "Correta (NÃO é recomendado)! Automatizar atividades sem antes analisá-las e simplificá-las resulta em 'automatizar o inútil' (como o elevador de papéis do escritório de 20 andares).",
+"D": "Incorreta (é um princípio válido). Redução de tempo de ciclo, padronização e parceria com fornecedores são recomendações diretas de Harrington."
+}
+}
+},
+{
+"id": "q31",
+"modulo_id": "modulo_4",
+"tipo": "vf_sequencia",
+"enunciado": "Sobre o ciclo de melhoria de processos (As-Is, To-Be, To-Do) e o papel da Padronização, julgue as sentenças em Verdadeiro (V) ou Falso (F):",
+"sentencas": [
+{
+"id": 1,
+"texto": "As-Is representa o mapeamento da situação atual; To-Be é o desenho do processo futuro ideal; e To-Do é o plano de ação e implantação das mudanças.",
+"correta": true
+},
+{
+"id": 2,
+"texto": "A Implantação das Mudanças (To-Do) 'não é o FIM, é o INÍCIO' porque inicia a operação contínua do novo processo, exigindo monitoramento para evitar deterioração.",
+"correta": true
+},
+{
+"id": 3,
+"texto": "Após implantar as mudanças (To-Do), a Padronização torna-se dispensável, pois a equipe já aprendeu o novo fluxo naturalmente.",
+"correta": false
+}
+],
+"dica_pergaminho": "Sem padronização (normas e instruções de trabalho), qualquer processo melhorado tende a regredir aos velhos hábitos com o passar do tempo.",
+"explicacao_detalhada": {
+"resumo_correta": "A sequência correta é V, V, F. A padronização logo após a implantação é indispensável para sustentar o novo patamar de desempenho.",
+"sentencas": {
+"1": "Verdadeira. As-Is = estado atual; To-Be = estado futuro desejado; To-Do = plano de transição e implantação.",
+"2": "Verdadeira. Implantar a mudança marca o início da operação do novo processo, que exige acompanhamento contínuo e cultura de processos.",
+"3": "Falsa! A Padronização normatiza os novos procedimentos e instruções de trabalho justamente para garantir a manutenção do novo patamar de desempenho."
+}
+}
+}
+]
+}
