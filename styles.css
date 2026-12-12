@@ -158,6 +158,8 @@ body {
 
 .btn:focus-visible,
 .icon-btn:focus-visible,
+.analysis-summary__toggle:focus-visible,
+.analysis-item__head:focus-visible,
 .alt-btn:focus-visible,
 .vf-toggle:focus-visible,
 .mg-card:focus-visible,
@@ -1543,13 +1545,45 @@ body {
 }
 
 .analysis-summary {
-  padding: 14px 16px;
+  padding: 0;
   border-radius: var(--radius-md);
   background: rgba(16, 185, 129, 0.08);
   border: 1px solid rgba(52, 211, 153, 0.3);
 }
 
-.analysis-summary h4,
+.analysis-summary__toggle {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 14px 16px;
+  color: var(--text-secondary);
+  font-family: var(--font-display);
+  font-size: 0.92rem;
+  font-weight: 700;
+  cursor: pointer;
+  list-style: none;
+}
+
+.analysis-summary__toggle::-webkit-details-marker,
+.analysis-item__head::-webkit-details-marker {
+  display: none;
+}
+
+.analysis-summary__toggle::after,
+.analysis-item__head::after {
+  content: '▾';
+  flex: 0 0 auto;
+  color: var(--cyan);
+  font-size: 1rem;
+  transition: transform 0.18s ease;
+}
+
+.analysis-summary[open] .analysis-summary__toggle::after,
+.analysis-item[open] .analysis-item__head::after {
+  transform: rotate(180deg);
+}
+
 .analysis-breakdown h4 {
   margin: 0 0 6px;
   font-family: var(--font-display);
@@ -1561,6 +1595,7 @@ body {
 
 .analysis-summary p {
   margin: 0;
+  padding: 0 16px 14px;
   font-size: 0.96rem;
 }
 
@@ -1574,11 +1609,12 @@ body {
 }
 
 .analysis-item {
-  padding: 11px 14px;
+  padding: 0;
   border-radius: var(--radius-md);
   border: 1px solid var(--border-subtle);
   background: rgba(15, 23, 42, 0.75);
   font-size: 0.92rem;
+  overflow: hidden;
 }
 
 .analysis-item--correct {
@@ -1594,8 +1630,15 @@ body {
   flex-wrap: wrap;
   align-items: center;
   gap: 8px;
-  margin-bottom: 4px;
+  padding: 11px 14px;
+  list-style: none;
   font-weight: 600;
+  cursor: pointer;
+}
+
+.analysis-item__head > span:first-child {
+  flex: 1 1 220px;
+  min-width: 0;
 }
 
 .item-status-tag {
@@ -1623,6 +1666,7 @@ body {
 
 .analysis-item__body {
   margin: 0;
+  padding: 0 14px 12px;
   color: var(--text-secondary);
 }
 

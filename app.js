@@ -208,6 +208,7 @@
     analysisTitle: document.getElementById('analysis-title'),
     analysisCombatStats: document.getElementById('analysis-combat-stats'),
     analysisReviewNotice: document.getElementById('analysis-review-notice'),
+    analysisSummary: document.querySelector('.analysis-summary'),
     analysisCorrectSummary: document.getElementById('analysis-correct-summary'),
     analysisItemsList: document.getElementById('analysis-items-list'),
     btnNextTurn: document.getElementById('btn-next-turn'),
@@ -977,7 +978,9 @@
     dom.analysisReviewNotice.classList.toggle('hidden', !queuedForReview);
 
     const exp = question.explicacao_detalhada || {};
-    dom.analysisCorrectSummary.textContent = exp.resumo_correta || 'Confira o detalhamento de cada item abaixo.';
+    dom.analysisSummary.open = false;
+    dom.analysisCorrectSummary.textContent =
+      exp.resumo_correta || 'Toque em uma alternativa abaixo para conferir a explicação.';
     dom.analysisItemsList.innerHTML = '';
 
     if (question.tipo === 'multipla_escolha') {
@@ -985,77 +988,50 @@
         const isRight = alt.letra === question.resposta_correta;
         const isUserPick = alt.letra === userAnswer;
         const detail = exp.itens?.[alt.letra] || '';
+        const statuses = [
+          { text: isRight ? 'CORRETA' : 'ERRADA', type: isRight ? 'ok' : 'err' }
+        ];
+        if (isUserPick) statuses.push({ text: 'SUA ESCOLHA', type: 'user' });
 
-        const li = document.createElement('li');
-        li.className = `analysis-item ${isRight ? 'analysis-item--correct' : 'analysis-item--wrong'}`;
-        li.innerHTML = `
-          <div class="analysis-item__head">
-            <span>Alternativa ${alt.letra}: ${alt.texto}</span>
-            <span class="item-status-tag ${isRight ? 'item-status-tag--ok' : 'item-status-tag--err'}">
-              ${isRight ? 'CORRETA' : 'ERRADA'}
-            </span>
-            ${isUserPick ? '<span class="item-status-tag item-status-tag--user">SUA ESCOLHA</span>' : ''}
-          </div>
-          <p class="analysis-item__body">${detail}</p>
-        `;
-        dom.analysisItemsList.appendChild(li);
+        appendAnalysisExplanation(`Alternativa ${alt.letra}: ${alt.texto}`, isRight, statuses, detail);
       });
     } else if (question.tipo === 'afirmativas') {
       question.afirmativas.forEach((af) => {
         const detail = exp.afirmativas?.[af.romano] || '';
         const looksRight = detail.toLowerCase().startsWith('correta');
-        const li = document.createElement('li');
-        li.className = `analysis-item ${looksRight ? 'analysis-item--correct' : 'analysis-item--wrong'}`;
-        li.innerHTML = `
-          <div class="analysis-item__head">
-            <span>Afirmativa ${af.romano}: ${af.texto}</span>
-            <span class="item-status-tag ${looksRight ? 'item-status-tag--ok' : 'item-status-tag--err'}">
-              ${looksRight ? 'VERDADEIRA' : 'FALSA'}
-            </span>
-          </div>
-          <p class="analysis-item__body">${detail}</p>
-        `;
-        dom.analysisItemsList.appendChild(li);
+        appendAnalysisExplanation(
+          `Afirmativa ${af.romano}: ${af.texto}`,
+          looksRight,
+          [{ text: looksRight ? 'VERDADEIRA' : 'FALSA', type: looksRight ? 'ok' : 'err' }],
+          detail
+        );
       });
 
       question.alternativas.forEach((alt) => {
         const isRight = alt.letra === question.resposta_correta;
         const isUserPick = alt.letra === userAnswer;
         const detail = exp.alternativas?.[alt.letra] || '';
-        const li = document.createElement('li');
-        li.className = `analysis-item ${isRight ? 'analysis-item--correct' : 'analysis-item--wrong'}`;
-        li.innerHTML = `
-          <div class="analysis-item__head">
-            <span>Opção ${alt.letra}: ${alt.texto}</span>
-            <span class="item-status-tag ${isRight ? 'item-status-tag--ok' : 'item-status-tag--err'}">
-              ${isRight ? 'CORRETA' : 'ERRADA'}
-            </span>
-            ${isUserPick ? '<span class="item-status-tag item-status-tag--user">SUA ESCOLHA</span>' : ''}
-          </div>
-          <p class="analysis-item__body">${detail}</p>
-        `;
-        dom.analysisItemsList.appendChild(li);
+        const statuses = [
+          { text: isRight ? 'CORRETA' : 'ERRADA', type: isRight ? 'ok' : 'err' }
+        ];
+        if (isUserPick) statuses.push({ text: 'SUA ESCOLHA', type: 'user' });
+
+        appendAnalysisExplanation(`Opção ${alt.letra}: ${alt.texto}`, isRight, statuses, detail);
       });
     } else if (question.tipo === 'vf_sequencia') {
       question.sentencas.forEach((s, idx) => {
         const userVal = userAnswer[s.id];
         const isUserRight = userVal === s.correta;
         const detail = exp.sentencas?.[String(s.id)] || '';
-        const li = document.createElement('li');
-        li.className = `analysis-item ${isUserRight ? 'analysis-item--correct' : 'analysis-item--wrong'}`;
-        li.innerHTML = `
-          <div class="analysis-item__head">
-            <span>Sentença ${idx + 1}: ${s.texto}</span>
-            <span class="item-status-tag ${s.correta ? 'item-status-tag--ok' : 'item-status-tag--err'}">
-              GABARITO: ${s.correta ? 'V' : 'F'}
-            </span>
-            <span class="item-status-tag item-status-tag--user">
-              VOCÊ MARCOU: ${userVal ? 'V' : 'F'}
-            </span>
-          </div>
-          <p class="analysis-item__body">${detail}</p>
-        `;
-        dom.analysisItemsList.appendChild(li);
+        appendAnalysisExplanation(
+          `Sentença ${idx + 1}: ${s.texto}`,
+          isUserRight,
+          [
+            { text: `GABARITO: ${s.correta ? 'V' : 'F'}`, type: s.correta ? 'ok' : 'err' },
+            { text: `VOCÊ MARCOU: ${userVal ? 'V' : 'F'}`, type: 'user' }
+          ],
+          detail
+        );
       });
     }
 
@@ -1066,6 +1042,33 @@
         state.reviewPoolForClaudiao.length === 0);
 
     dom.btnNextTurn.textContent = willEndBattle ? 'Ver Relatório Final →' : 'Próximo Turno →';
+  }
+
+  function appendAnalysisExplanation(label, isCorrect, statuses, explanation) {
+    const item = document.createElement('li');
+    const disclosure = document.createElement('details');
+    disclosure.className = `analysis-item ${isCorrect ? 'analysis-item--correct' : 'analysis-item--wrong'}`;
+
+    const summary = document.createElement('summary');
+    summary.className = 'analysis-item__head';
+    const labelElement = document.createElement('span');
+    labelElement.textContent = label;
+    summary.appendChild(labelElement);
+
+    statuses.forEach((status) => {
+      const tag = document.createElement('span');
+      tag.className = `item-status-tag item-status-tag--${status.type}`;
+      tag.textContent = status.text;
+      summary.appendChild(tag);
+    });
+
+    const body = document.createElement('p');
+    body.className = 'analysis-item__body';
+    body.textContent = explanation || 'Não há explicação cadastrada para este item.';
+
+    disclosure.append(summary, body);
+    item.appendChild(disclosure);
+    dom.analysisItemsList.appendChild(item);
   }
 
   function advanceStageOrFinish() {
